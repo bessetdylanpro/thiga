@@ -1,0 +1,2120 @@
+{
+  "customers": [
+    {
+      "name": "Atelier Nova",
+      "plan": "free",
+      "segment": "TPE",
+      "arr_eur": 0,
+      "contact_name": "Alice Perrin",
+      "contact_email": "alice.perrin@exemple.fr"
+    },
+    {
+      "name": "Pixel & Co",
+      "plan": "free",
+      "segment": "TPE",
+      "arr_eur": 0,
+      "contact_name": "Thomas Garnier",
+      "contact_email": "thomas.garnier@exemple.fr"
+    },
+    {
+      "name": "Bureau Lumen",
+      "plan": "free",
+      "segment": "TPE",
+      "arr_eur": 0,
+      "contact_name": "Julie Morel",
+      "contact_email": "julie.morel@exemple.fr"
+    },
+    {
+      "name": "Studio Cobalt",
+      "plan": "free",
+      "segment": "TPE",
+      "arr_eur": 0,
+      "contact_name": "Nicolas Faure",
+      "contact_email": "nicolas.faure@exemple.fr"
+    },
+    {
+      "name": "Collectif Mistral",
+      "plan": "free",
+      "segment": "PME",
+      "arr_eur": 0,
+      "contact_name": "Camille Roux",
+      "contact_email": "camille.roux@exemple.fr"
+    },
+    {
+      "name": "Maison Épure",
+      "plan": "free",
+      "segment": "TPE",
+      "arr_eur": 0,
+      "contact_name": "Antoine Blanc",
+      "contact_email": "antoine.blanc@exemple.fr"
+    },
+    {
+      "name": "Agence Pollen",
+      "plan": "free",
+      "segment": "TPE",
+      "arr_eur": 0,
+      "contact_name": "Sarah Chevalier",
+      "contact_email": "sarah.chevalier@exemple.fr"
+    },
+    {
+      "name": "Les Créatifs Associés",
+      "plan": "free",
+      "segment": "PME",
+      "arr_eur": 0,
+      "contact_name": "Maxime André",
+      "contact_email": "maxime.andre@exemple.fr"
+    },
+    {
+      "name": "Groupe Althéa",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 4800,
+      "contact_name": "Élodie Vincent",
+      "contact_email": "elodie.vincent@exemple.fr"
+    },
+    {
+      "name": "Cabinet Horizon",
+      "plan": "pro",
+      "segment": "TPE",
+      "arr_eur": 2400,
+      "contact_name": "Paul Mercier",
+      "contact_email": "paul.mercier@exemple.fr"
+    },
+    {
+      "name": "Logistique Boréal",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 9600,
+      "contact_name": "Manon Lefèvre",
+      "contact_email": "manon.lefevre@exemple.fr"
+    },
+    {
+      "name": "Éditions Sillage",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 7200,
+      "contact_name": "Hugo Fontaine",
+      "contact_email": "hugo.fontaine@exemple.fr"
+    },
+    {
+      "name": "Conseil Orbe",
+      "plan": "pro",
+      "segment": "TPE",
+      "arr_eur": 3600,
+      "contact_name": "Inès Lambert",
+      "contact_email": "ines.lambert@exemple.fr"
+    },
+    {
+      "name": "Bâtiment Arpège",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 12000,
+      "contact_name": "Lucas Bonnet",
+      "contact_email": "lucas.bonnet@exemple.fr"
+    },
+    {
+      "name": "Formation Déclic",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 5400,
+      "contact_name": "Emma François",
+      "contact_email": "emma.francois@exemple.fr"
+    },
+    {
+      "name": "Comptoir Véra",
+      "plan": "pro",
+      "segment": "TPE",
+      "arr_eur": 1800,
+      "contact_name": "Mathis Legrand",
+      "contact_email": "mathis.legrand@exemple.fr"
+    },
+    {
+      "name": "Réseau Kanso",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 8400,
+      "contact_name": "Chloé Giraud",
+      "contact_email": "chloe.giraud@exemple.fr"
+    },
+    {
+      "name": "Services Altitude",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 14400,
+      "contact_name": "Nathan Rousseau",
+      "contact_email": "nathan.rousseau@exemple.fr"
+    },
+    {
+      "name": "Mutuelle Solstice",
+      "plan": "enterprise",
+      "segment": "ETI",
+      "arr_eur": 78000,
+      "contact_name": "Laura Millet",
+      "contact_email": "laura.millet@exemple.fr"
+    },
+    {
+      "name": "Industries Calypso",
+      "plan": "enterprise",
+      "segment": "ETI",
+      "arr_eur": 112000,
+      "contact_name": "Alexandre Girard",
+      "contact_email": "alexandre.girard@exemple.fr"
+    },
+    {
+      "name": "Groupe Nébula",
+      "plan": "enterprise",
+      "segment": "ETI",
+      "arr_eur": 96000,
+      "contact_name": "Marine Chevalier",
+      "contact_email": "marine.chevalier@exemple.fr"
+    },
+    {
+      "name": "Finances Opaline",
+      "plan": "enterprise",
+      "segment": "ETI",
+      "arr_eur": 54000,
+      "contact_name": "Romain Pelletier",
+      "contact_email": "romain.pelletier@exemple.fr"
+    },
+    {
+      "name": "Réseau Terranova",
+      "plan": "enterprise",
+      "segment": "ETI",
+      "arr_eur": 120000,
+      "contact_name": "Sophie Caron",
+      "contact_email": "sophie.caron@exemple.fr"
+    },
+    {
+      "name": "Studio Kéron",
+      "plan": "pro",
+      "segment": "TPE",
+      "arr_eur": 3000,
+      "contact_name": "Baptiste Colin",
+      "contact_email": "baptiste.colin@exemple.fr"
+    },
+    {
+      "name": "Agence Traverse",
+      "plan": "pro",
+      "segment": "PME",
+      "arr_eur": 6600,
+      "contact_name": "Clara Aubert",
+      "contact_email": "clara.aubert@exemple.fr"
+    }
+  ],
+  "features": [
+    {
+      "ref": "F01",
+      "title": "Personnalisation des vues Kanban",
+      "problem": "Les utilisateurs ne peuvent pas suffisamment personnaliser leurs tableaux selon leurs méthodes de travail, notamment les colonnes, les regroupements et les informations affichées.",
+      "theme": "Vues et tableaux",
+      "stage": "priorise",
+      "moscow": "should"
+    },
+    {
+      "ref": "F02",
+      "title": "Rapports personnalisables et exports avancés",
+      "problem": "Les responsables doivent pouvoir construire des rapports adaptés à leurs besoins et exporter des données filtrées sans retraitement manuel.",
+      "theme": "Reporting et exports",
+      "stage": "story_a_relire",
+      "moscow": "must"
+    },
+    {
+      "ref": "F03",
+      "title": "Paramétrage des notifications",
+      "problem": "Les utilisateurs reçoivent trop de notifications et ne peuvent pas choisir précisément les événements et canaux qui les concernent.",
+      "theme": "Notifications",
+      "stage": "pret_pour_dev",
+      "moscow": "should"
+    },
+    {
+      "ref": "F04",
+      "title": "Optimisation des performances des tableaux",
+      "problem": "Les tableaux volumineux peuvent présenter des temps de chargement élevés et des ralentissements lors des interactions.",
+      "theme": "Performance et fiabilité",
+      "stage": "a_prioriser",
+      "moscow": null
+    },
+    {
+      "ref": "F05",
+      "title": "Commentaires et mentions dans les tâches",
+      "problem": "Les échanges liés aux tâches manquent de visibilité et les utilisateurs souhaitent faciliter les discussions directement dans leur contexte de travail.",
+      "theme": "Collaboration",
+      "stage": "priorise",
+      "moscow": "should"
+    },
+    {
+      "ref": "F06",
+      "title": "Synchronisation avec les calendriers externes",
+      "problem": "Les équipes souhaitent retrouver leurs échéances Taskflow dans leur calendrier professionnel sans ressaisie manuelle.",
+      "theme": "Intégrations",
+      "stage": "a_prioriser",
+      "moscow": null
+    },
+    {
+      "ref": "F07",
+      "title": "Amélioration de l'expérience mobile",
+      "problem": "Certaines actions courantes sont difficiles à effectuer depuis un smartphone, notamment la modification des tâches et la navigation entre les projets.",
+      "theme": "Application mobile",
+      "stage": "a_prioriser",
+      "moscow": null
+    },
+    {
+      "ref": "F08",
+      "title": "Gestion avancée des rôles et permissions",
+      "problem": "Les administrateurs manquent de granularité pour contrôler les accès aux projets et aux informations sensibles.",
+      "theme": "Droits et administration",
+      "stage": "priorise",
+      "moscow": "must"
+    },
+    {
+      "ref": "F09",
+      "title": "Parcours de découverte et onboarding",
+      "problem": "Les nouveaux utilisateurs ont du mal à comprendre les fonctionnalités principales et à configurer leur premier espace de travail.",
+      "theme": "Prise en main",
+      "stage": "story_a_relire",
+      "moscow": "could"
+    },
+    {
+      "ref": "F10",
+      "title": "Gestion centralisée de la facturation",
+      "problem": "Les administrateurs souhaitent retrouver les factures, les moyens de paiement et les informations d'abonnement au même endroit.",
+      "theme": "Offres et facturation",
+      "stage": "pret_pour_dev",
+      "moscow": "must"
+    },
+    {
+      "ref": "F11",
+      "title": "Filtres avancés et vues sauvegardées",
+      "problem": "Les utilisateurs doivent reconstruire régulièrement les mêmes filtres et ne peuvent pas facilement retrouver leurs configurations de travail.",
+      "theme": "Vues et tableaux",
+      "stage": "priorise",
+      "moscow": "should"
+    },
+    {
+      "ref": "F12",
+      "title": "Historique des modifications et audit",
+      "problem": "Les organisations ont besoin de retracer les changements effectués sur les tâches et les projets pour faciliter le suivi et la conformité.",
+      "theme": "Droits et administration",
+      "stage": "a_prioriser",
+      "moscow": null
+    }
+  ],
+  "reference_stories": [
+    {
+      "title": "Personnaliser les colonnes d'un tableau Kanban",
+      "as_a": "En tant que chef de projet",
+      "i_want": "je veux pouvoir renommer, ajouter et réorganiser les colonnes de mon tableau Kanban",
+      "so_that": "afin d'adapter le suivi des tâches à notre processus métier.",
+      "acceptance_criteria": [
+        {
+          "given": "un utilisateur dispose des droits de modification sur un tableau",
+          "when": "il ajoute une nouvelle colonne avec un nom valide",
+          "then": "la colonne apparaît dans le tableau et peut recevoir des tâches"
+        },
+        {
+          "given": "un tableau contient plusieurs colonnes",
+          "when": "l'utilisateur modifie l'ordre des colonnes",
+          "then": "le nouvel ordre est conservé pour les prochains accès au tableau"
+        },
+        {
+          "given": "une colonne contient des tâches",
+          "when": "l'utilisateur la renomme",
+          "then": "le nouveau nom est affiché sans modifier les tâches associées"
+        },
+        {
+          "given": "un utilisateur ne possède que des droits de lecture",
+          "when": "il consulte les paramètres du tableau",
+          "then": "les actions de modification des colonnes ne sont pas accessibles"
+        }
+      ],
+      "story_points": 5,
+      "complexity_reason": "La fonctionnalité nécessite de gérer les droits, la persistance de la configuration et la compatibilité avec les tableaux existants."
+    },
+    {
+      "title": "Configurer les notifications par événement",
+      "as_a": "En tant que membre d'une équipe",
+      "i_want": "je veux choisir les événements pour lesquels je souhaite recevoir une notification",
+      "so_that": "afin de rester informé des informations importantes sans être submergé de messages.",
+      "acceptance_criteria": [
+        {
+          "given": "un utilisateur est connecté à son compte",
+          "when": "il ouvre ses préférences de notification",
+          "then": "il visualise la liste des événements configurables"
+        },
+        {
+          "given": "un utilisateur désactive les notifications liées aux commentaires",
+          "when": "un commentaire est publié sur une tâche à laquelle il participe",
+          "then": "il ne reçoit pas de notification pour cet événement"
+        },
+        {
+          "given": "un utilisateur modifie ses préférences",
+          "when": "il quitte puis rouvre ses paramètres",
+          "then": "ses choix précédents sont conservés"
+        }
+      ],
+      "story_points": 3,
+      "complexity_reason": "La logique métier est limitée mais nécessite de prendre en compte plusieurs types d'événements et de préserver les préférences individuelles."
+    },
+    {
+      "title": "Exporter un rapport de suivi de projet",
+      "as_a": "En tant que responsable de projet",
+      "i_want": "je veux exporter un rapport contenant les tâches correspondant à mes filtres",
+      "so_that": "afin de partager un état d'avancement avec des personnes qui n'utilisent pas Taskflow.",
+      "acceptance_criteria": [
+        {
+          "given": "un utilisateur consulte un projet contenant des tâches",
+          "when": "il applique un ou plusieurs filtres",
+          "then": "seules les tâches correspondant aux filtres sont prises en compte dans le rapport"
+        },
+        {
+          "given": "un utilisateur dispose de droits d'export",
+          "when": "il demande un export au format CSV",
+          "then": "un fichier CSV contenant les données visibles et les colonnes sélectionnées est généré"
+        },
+        {
+          "given": "aucune tâche ne correspond aux filtres sélectionnés",
+          "when": "l'utilisateur lance un export",
+          "then": "un message explicite indique qu'aucune donnée ne correspond à sa sélection"
+        },
+        {
+          "given": "un export contient des caractères accentués",
+          "when": "le fichier est ouvert dans un tableur compatible",
+          "then": "les caractères sont correctement encodés"
+        }
+      ],
+      "story_points": 8,
+      "complexity_reason": "Le périmètre implique la gestion des filtres, des permissions, de volumes de données variables et de la génération fiable de fichiers."
+    },
+    {
+      "title": "Consulter les informations de son abonnement",
+      "as_a": "En tant qu'administrateur de compte",
+      "i_want": "je veux consulter le détail de mon offre et sa prochaine échéance de facturation",
+      "so_that": "afin d'anticiper les renouvellements et de gérer mon abonnement en autonomie.",
+      "acceptance_criteria": [
+        {
+          "given": "un administrateur est connecté",
+          "when": "il ouvre la page de facturation",
+          "then": "il visualise le nom de son offre et son statut actuel"
+        },
+        {
+          "given": "un abonnement possède une prochaine échéance",
+          "when": "l'administrateur consulte les informations de facturation",
+          "then": "la date de prochaine échéance est affichée"
+        },
+        {
+          "given": "un utilisateur ne dispose pas des droits d'administration",
+          "when": "il tente d'accéder à la gestion de l'abonnement",
+          "then": "l'accès lui est refusé"
+        }
+      ],
+      "story_points": 1,
+      "complexity_reason": "La fonctionnalité repose principalement sur l'affichage de données d'abonnement déjà disponibles et sur une vérification simple des permissions."
+    }
+  ],
+  "messages": [
+    {
+      "ref": "M001",
+      "channel": "email",
+      "sender_name": "Élodie Vincent",
+      "sender_email": "elodie.vincent@exemple.fr",
+      "customer_name": "Groupe Althéa",
+      "subject": "Trop de notifications depuis notre arrivée",
+      "body": "Bonjour, depuis quelques semaines je reçois énormément de mails Taskflow. Chaque commentaire, chaque déplacement de tâche, chaque petite modification déclenche quelque chose. Est-ce qu'on pourrait choisir ce qu'on reçoit ? Je voudrais garder les notifications importantes, notamment les assignations et les échéances, mais couper le reste. Merci !",
+      "received_at": "2026-09-14T09:12:00+02:00"
+    },
+    {
+      "ref": "M002",
+      "channel": "ticket",
+      "sender_name": "Paul Mercier",
+      "sender_email": "paul.mercier@exemple.fr",
+      "customer_name": "Cabinet Horizon",
+      "subject": "Impossible de retrouver mes filtres",
+      "body": "Bonjour, je dois recréer tous les matins les mêmes filtres sur mon tableau. Filtre par personne, puis par statut. Il serait vraiment pratique de pouvoir enregistrer cette configuration et la retrouver directement.",
+      "received_at": "2026-09-14T10:34:00+02:00"
+    },
+    {
+      "ref": "M003",
+      "channel": "email",
+      "sender_name": "Manon Lefèvre",
+      "sender_email": "manon.lefevre@exemple.fr",
+      "customer_name": "Logistique Boréal",
+      "subject": "Notifications beaucoup trop nombreuses",
+      "body": "Bonjour l'équipe,\n\nNos collaborateurs commencent à se plaindre du volume de notifications. Certains finissent par tout désactiver, ce qui est dommage car ils ratent ensuite les informations importantes. Peut-on avoir une configuration individuelle pour sélectionner les notifications reçues ?\n\nBonne journée.",
+      "received_at": "2026-09-15T11:05:00+02:00"
+    },
+    {
+      "ref": "M004",
+      "channel": "slack",
+      "sender_name": "Maxime Renaud",
+      "sender_email": "maxime.renaud@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Retour démo Atelier Nova : ils demandent si on peut changer les noms des colonnes Kanban et choisir leur ordre. Ils ont un process commercial qui ne colle pas aux colonnes actuelles.",
+      "received_at": "2026-09-15T14:22:00+02:00"
+    },
+    {
+      "ref": "M005",
+      "channel": "nps",
+      "sender_name": "Julie Morel",
+      "sender_email": "julie.morel@exemple.fr",
+      "customer_name": "Bureau Lumen",
+      "subject": null,
+      "body": "L'outil est bien mais je reçois beaucoup trop de mails. Je ne veux pas être avertie de chaque petite modification faite par mes collègues.",
+      "received_at": "2026-09-16T08:40:00+02:00"
+    },
+    {
+      "ref": "M006",
+      "channel": "ticket",
+      "sender_name": "Antoine Blanc",
+      "sender_email": "antoine.blanc@exemple.fr",
+      "customer_name": "Maison Épure",
+      "subject": "Question sur la récupération de mon compte",
+      "body": "Bonjour, j'ai oublié mon mot de passe et je ne parviens plus à me connecter. Pouvez-vous m'aider à récupérer mon accès ?",
+      "received_at": "2026-09-16T09:15:00+02:00"
+    },
+    {
+      "ref": "M007",
+      "channel": "email",
+      "sender_name": "Laura Millet",
+      "sender_email": "laura.millet@exemple.fr",
+      "customer_name": "Mutuelle Solstice",
+      "subject": "Besoin d'un historique détaillé des actions",
+      "body": "Bonjour,\n\nDans le cadre de nos contrôles internes, nous devons pouvoir savoir qui a modifié une tâche, à quelle date et quelle était sa valeur précédente. Aujourd'hui, nous ne pouvons pas reconstituer correctement l'historique d'un projet.\n\nNous aimerions disposer d'un journal d'audit consultable et exportable, avec les changements effectués par chaque collaborateur.\n\nEst-ce quelque chose de prévu ?",
+      "received_at": "2026-09-17T10:20:00+02:00"
+    },
+    {
+      "ref": "M008",
+      "channel": "app_store",
+      "sender_name": "Utilisateur Taskflow",
+      "sender_email": "mobile-feedback@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Application sympa mais modifier une tâche depuis mon téléphone est une galère. Je dois parfois passer par plusieurs écrans pour faire une simple modification.",
+      "received_at": "2026-09-18T17:42:00+02:00"
+    },
+    {
+      "ref": "M009",
+      "channel": "email",
+      "sender_name": "Lucas Bonnet",
+      "sender_email": "lucas.bonnet@exemple.fr",
+      "customer_name": "Bâtiment Arpège",
+      "subject": "Ajouter des permissions plus fines",
+      "body": "Bonjour,\n\nNous avons plusieurs équipes et tous les utilisateurs ne doivent pas avoir accès aux mêmes informations. Actuellement les rôles disponibles sont trop limités. Nous aimerions pouvoir gérer les permissions à un niveau plus précis, par exemple autoriser la consultation d'un projet sans permettre sa modification.\n\nMerci pour votre retour.",
+      "received_at": "2026-09-21T09:30:00+02:00"
+    },
+    {
+      "ref": "M010",
+      "channel": "ticket",
+      "sender_name": "Sarah Chevalier",
+      "sender_email": "sarah.chevalier@exemple.fr",
+      "customer_name": "Agence Pollen",
+      "subject": "Bug : les notifications ne s'arrêtent pas",
+      "body": "Bonjour, j'ai désactivé les notifications par email dans mes paramètres hier soir mais je continue à recevoir les emails de commentaires ce matin. J'ai vérifié, le paramètre est toujours désactivé. Merci de regarder.",
+      "received_at": "2026-09-21T10:18:00+02:00"
+    },
+    {
+      "ref": "M011",
+      "channel": "nps",
+      "sender_name": "Thomas Garnier",
+      "sender_email": "thomas.garnier@exemple.fr",
+      "customer_name": "Pixel & Co",
+      "subject": null,
+      "body": "Je voudrais pouvoir retrouver directement mes vues enregistrées au lieu de refaire les mêmes recherches chaque fois.",
+      "received_at": "2026-09-22T13:45:00+02:00"
+    },
+    {
+      "ref": "M012",
+      "channel": "email",
+      "sender_name": "Marine Chevalier",
+      "sender_email": "marine.chevalier@exemple.fr",
+      "customer_name": "Groupe Nébula",
+      "subject": "Notifications et organisation des vues",
+      "body": "Bonjour,\n\nDeux remarques de nos équipes :\n1. Elles souhaitent choisir les notifications qu'elles reçoivent, notamment ne plus être averties des simples changements de statut.\n2. Elles aimeraient enregistrer leurs filtres de tâches pour retrouver facilement leurs vues quotidiennes.\n\nCes deux sujets reviennent régulièrement dans nos réunions internes.\n\nCordialement.",
+      "received_at": "2026-09-23T09:05:00+02:00"
+    },
+    {
+      "ref": "M013",
+      "channel": "ticket",
+      "sender_name": "Maxime André",
+      "sender_email": "maxime.andre@exemple.fr",
+      "customer_name": "Les Créatifs Associés",
+      "subject": "Problème de synchronisation",
+      "body": "Bonjour, ma synchronisation ne marche plus. J'ai essayé plusieurs fois, rien à faire.",
+      "received_at": "2026-09-23T11:32:00+02:00"
+    },
+    {
+      "ref": "M014",
+      "channel": "slack",
+      "sender_name": "Claire Martin",
+      "sender_email": "claire.martin@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Retour support Cabinet Horizon : ils passent beaucoup de temps à refaire les mêmes filtres. Demande d'enregistrer une vue avec les critères et de pouvoir la partager aux collègues.",
+      "received_at": "2026-09-24T15:10:00+02:00"
+    },
+    {
+      "ref": "M015",
+      "channel": "email",
+      "sender_name": "Nicolas Faure",
+      "sender_email": "nicolas.faure@exemple.fr",
+      "customer_name": "Studio Cobalt",
+      "subject": "Suggestion : améliorer l'application mobile",
+      "body": "Bonjour,\n\nJe travaille souvent en déplacement. Il manque la possibilité de modifier rapidement les dates d'échéance et les personnes assignées depuis l'application mobile. Pour l'instant je dois sortir mon téléphone et utiliser la version navigateur, ce n'est pas très pratique.\n\nMerci.",
+      "received_at": "2026-09-25T08:55:00+02:00"
+    },
+    {
+      "ref": "M016",
+      "channel": "ticket",
+      "sender_name": "Hugo Fontaine",
+      "sender_email": "hugo.fontaine@exemple.fr",
+      "customer_name": "Éditions Sillage",
+      "subject": "Question : importer nos utilisateurs",
+      "body": "Bonjour, comment ajouter plusieurs utilisateurs en même temps à notre espace ? Nous avons une trentaine de personnes à inviter et je voudrais éviter de saisir les adresses une par une.",
+      "received_at": "2026-09-25T14:05:00+02:00"
+    },
+    {
+      "ref": "M017",
+      "channel": "nps",
+      "sender_name": "Emma François",
+      "sender_email": "emma.francois@exemple.fr",
+      "customer_name": "Formation Déclic",
+      "subject": null,
+      "body": "Les notifications sont vraiment trop présentes. J'ai parfois 40 mails dans la journée pour des choses qui ne me concernent pas directement. Pouvoir sélectionner les types d'alertes serait un vrai plus.",
+      "received_at": "2026-09-28T09:20:00+02:00"
+    },
+    {
+      "ref": "M018",
+      "channel": "email",
+      "sender_name": "Inès Lambert",
+      "sender_email": "ines.lambert@exemple.fr",
+      "customer_name": "Conseil Orbe",
+      "subject": "Synchronisation calendrier",
+      "body": "Bonjour,\n\nNous utilisons quotidiennement un calendrier externe pour organiser les rendez-vous et les échéances. Il serait très utile que les dates des tâches Taskflow puissent apparaître automatiquement dans notre calendrier, sans devoir les recopier.\n\nUne synchronisation avec Google Calendar ou Outlook serait idéale.\n\nBonne journée.",
+      "received_at": "2026-09-28T10:40:00+02:00"
+    },
+    {
+      "ref": "M019",
+      "channel": "email",
+      "sender_name": "Romain Pelletier",
+      "sender_email": "romain.pelletier@exemple.fr",
+      "customer_name": "Finances Opaline",
+      "subject": "Demande spécifique : export d'audit avec signature",
+      "body": "Bonjour,\n\nNous devons répondre à des exigences internes de traçabilité. Nous souhaitons disposer d'un export PDF du journal d'activité, avec une signature numérique vérifiable, un horodatage certifié et une empreinte cryptographique pour chaque événement.\n\nCette fonctionnalité est essentielle à notre processus de validation documentaire. Nous sommes prêts à échanger sur les modalités techniques.\n\nCordialement.",
+      "received_at": "2026-09-29T11:15:00+02:00"
+    },
+    {
+      "ref": "M020",
+      "channel": "ticket",
+      "sender_name": "Baptiste Colin",
+      "sender_email": "baptiste.colin@exemple.fr",
+      "customer_name": "Studio Kéron",
+      "subject": "Erreur lors de la modification d'une tâche",
+      "body": "Depuis ce matin, quand je change le responsable d'une tâche, la page se recharge mais l'ancien responsable reste affiché. Si je reviens sur la tâche après quelques minutes, la modification n'a pas été enregistrée. J'ai testé sur Chrome et Safari.",
+      "received_at": "2026-09-30T09:48:00+02:00"
+    },
+    {
+      "ref": "M021",
+      "channel": "slack",
+      "sender_name": "Julien Perrin",
+      "sender_email": "julien.perrin@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Démo avec Réseau Terranova : demande de pouvoir exporter un audit détaillé avec signature électronique et preuve d'intégrité des événements. À garder en tête, c'est une exigence très spécifique de leur conformité interne.",
+      "received_at": "2026-10-01T16:30:00+02:00"
+    },
+    {
+      "ref": "M022",
+      "channel": "email",
+      "sender_name": "Chloé Giraud",
+      "sender_email": "chloe.giraud@exemple.fr",
+      "customer_name": "Réseau Kanso",
+      "subject": "Pouvoir enregistrer plusieurs vues",
+      "body": "Bonjour,\n\nNous utilisons différents tableaux selon les équipes. Chaque responsable applique des filtres différents et doit tout refaire lorsqu'il revient sur le projet. Nous aimerions enregistrer plusieurs configurations et pouvoir leur donner un nom.\n\nMerci pour votre aide.",
+      "received_at": "2026-10-02T09:17:00+02:00"
+    },
+    {
+      "ref": "M023",
+      "channel": "ticket",
+      "sender_name": "Camille Roux",
+      "sender_email": "camille.roux@exemple.fr",
+      "customer_name": "Collectif Mistral",
+      "subject": "Comment fonctionne la facturation annuelle ?",
+      "body": "Bonjour, je souhaite savoir si nous pouvons passer d'un abonnement mensuel à un abonnement annuel et comment se calcule le montant restant. Merci.",
+      "received_at": "2026-10-02T14:28:00+02:00"
+    },
+    {
+      "ref": "M024",
+      "channel": "email",
+      "sender_name": "Sophie Caron",
+      "sender_email": "sophie.caron@exemple.fr",
+      "customer_name": "Réseau Terranova",
+      "subject": "Relance concernant notre besoin d'audit",
+      "body": "Bonjour,\n\nJe reviens vers vous concernant notre demande d'export d'audit avec signature numérique et preuve cryptographique. Notre équipe conformité confirme que le besoin concerne l'ensemble des événements, y compris les changements de permissions et les suppressions.\n\nNous aimerions savoir si vous envisagez cette évolution.\n\nBien cordialement.",
+      "received_at": "2026-10-05T10:05:00+02:00"
+    },
+    {
+      "ref": "M025",
+      "channel": "email",
+      "sender_name": "Manon Lefèvre",
+      "sender_email": "manon.lefevre@exemple.fr",
+      "customer_name": "Logistique Boréal",
+      "subject": "Depuis la dernière mise à jour, les tableaux sont lents",
+      "body": "Bonjour,\n\nDepuis la mise à jour du 12 octobre, nos tableaux mettent beaucoup plus de temps à s'ouvrir. Certains prennent presque 15 secondes alors qu'avant c'était instantané. Nous avons plusieurs centaines de tâches par projet. Cela devient pénalisant pour les équipes.\n\nPouvez-vous regarder ?",
+      "received_at": "2026-10-13T08:42:00+02:00"
+    },
+    {
+      "ref": "M026",
+      "channel": "ticket",
+      "sender_name": "Paul Mercier",
+      "sender_email": "paul.mercier@exemple.fr",
+      "customer_name": "Cabinet Horizon",
+      "subject": "Gros ralentissements sur les tableaux",
+      "body": "Depuis hier c'est devenu inutilisable. Quand je passe d'une colonne à l'autre ou que je déplace une tâche, il y a plusieurs secondes de latence. Avant la mise à jour du 12 octobre tout fonctionnait normalement. Nous avons testé sur deux ordinateurs.",
+      "received_at": "2026-10-13T09:10:00+02:00"
+    },
+    {
+      "ref": "M027",
+      "channel": "email",
+      "sender_name": "Élodie Vincent",
+      "sender_email": "elodie.vincent@exemple.fr",
+      "customer_name": "Groupe Althéa",
+      "subject": "Problème de performances depuis la release",
+      "body": "Bonjour,\n\nNous avons remarqué une forte dégradation des performances depuis votre dernière livraison. L'ouverture des projets est beaucoup plus lente, particulièrement sur les espaces contenant plusieurs tableaux. Plusieurs collaborateurs nous ont déjà remonté le problème.\n\nEst-ce identifié de votre côté ?",
+      "received_at": "2026-10-13T10:25:00+02:00"
+    },
+    {
+      "ref": "M028",
+      "channel": "ticket",
+      "sender_name": "Alexandre Girard",
+      "sender_email": "alexandre.girard@exemple.fr",
+      "customer_name": "Industries Calypso",
+      "subject": "Bug critique : déplacements de tâches bloqués",
+      "body": "Bonjour, depuis la mise à jour d'hier, lorsque nous déplaçons une tâche vers une autre colonne, le déplacement met plusieurs secondes à s'afficher et parfois la tâche revient dans sa colonne initiale. Cela concerne plusieurs projets et plusieurs utilisateurs. Le problème est reproductible.",
+      "received_at": "2026-10-13T11:02:00+02:00"
+    },
+    {
+      "ref": "M029",
+      "channel": "slack",
+      "sender_name": "Claire Martin",
+      "sender_email": "claire.martin@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Urgent : depuis la release, plusieurs clients remontent des lenteurs importantes sur les Kanban. Logistique Boréal, Althéa et Horizon sont concernés. À investiguer rapidement, ça semble corrélé à la livraison du 12/10.",
+      "received_at": "2026-10-13T11:35:00+02:00"
+    },
+    {
+      "ref": "M030",
+      "channel": "email",
+      "sender_name": "Marine Chevalier",
+      "sender_email": "marine.chevalier@exemple.fr",
+      "customer_name": "Groupe Nébula",
+      "subject": "Plusieurs anomalies après la mise à jour",
+      "body": "Bonjour,\n\nNous rencontrons plusieurs difficultés depuis la dernière livraison :\n- Les tableaux sont nettement plus lents à charger.\n- Les déplacements de tâches prennent parfois plusieurs secondes.\n- Les notifications de commentaires arrivent parfois en double.\n\nCes problèmes perturbent le travail quotidien de nos équipes. Merci de nous indiquer si une correction est prévue.",
+      "received_at": "2026-10-13T14:20:00+02:00"
+    },
+    {
+      "ref": "M031",
+      "channel": "nps",
+      "sender_name": "Laura Millet",
+      "sender_email": "laura.millet@exemple.fr",
+      "customer_name": "Mutuelle Solstice",
+      "subject": null,
+      "body": "Très déçue par la dernière mise à jour. Les tableaux sont devenus extrêmement lents. On a parfois l'impression que rien ne se passe quand on clique. C'est vraiment gênant avec nos équipes.",
+      "received_at": "2026-10-14T08:30:00+02:00"
+    },
+    {
+      "ref": "M032",
+      "channel": "ticket",
+      "sender_name": "Thomas Garnier",
+      "sender_email": "thomas.garnier@exemple.fr",
+      "customer_name": "Pixel & Co",
+      "subject": "Taskflow est lent",
+      "body": "C'est lent depuis la mise à jour. Chaque action prend un temps fou. Il faut faire quelque chose.",
+      "received_at": "2026-10-14T09:05:00+02:00"
+    },
+    {
+      "ref": "M033",
+      "channel": "email",
+      "sender_name": "Lucas Bonnet",
+      "sender_email": "lucas.bonnet@exemple.fr",
+      "customer_name": "Bâtiment Arpège",
+      "subject": "Dégradation de la vitesse d'affichage",
+      "body": "Bonjour,\n\nNous avons constaté que les tableaux de suivi chantier sont beaucoup plus longs à charger depuis votre dernière mise à jour. La navigation entre les vues est également moins fluide. Cela représente une perte de temps importante pour nos chefs de projet qui consultent les tableaux plusieurs dizaines de fois par jour.\n\nMerci de nous tenir informés.",
+      "received_at": "2026-10-14T10:12:00+02:00"
+    },
+    {
+      "ref": "M034",
+      "channel": "app_store",
+      "sender_name": "Utilisateur Taskflow",
+      "sender_email": "mobile-feedback@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Depuis la dernière mise à jour, l'application rame énormément. Les listes mettent une éternité à s'afficher et parfois ça freeze.",
+      "received_at": "2026-10-14T12:40:00+02:00"
+    },
+    {
+      "ref": "M035",
+      "channel": "email",
+      "sender_name": "Romain Pelletier",
+      "sender_email": "romain.pelletier@exemple.fr",
+      "customer_name": "Finances Opaline",
+      "subject": "Évolution de l'export d'audit",
+      "body": "Bonjour,\n\nNous souhaitons confirmer notre besoin d'export PDF signé avec une empreinte cryptographique par événement. Nous avons commencé à étudier une alternative si ce besoin ne peut pas être couvert dans les prochains mois.\n\nNous avons déjà évoqué ce point lors de nos précédents échanges.\n\nCordialement.",
+      "received_at": "2026-10-15T09:40:00+02:00"
+    },
+    {
+      "ref": "M036",
+      "channel": "ticket",
+      "sender_name": "Nicolas Faure",
+      "sender_email": "nicolas.faure@exemple.fr",
+      "customer_name": "Studio Cobalt",
+      "subject": "L'application mobile plante à l'ouverture",
+      "body": "Bonjour, depuis la dernière mise à jour de l'application iOS, elle se ferme toute seule au lancement. J'ai redémarré mon téléphone et réinstallé l'application, le problème persiste. iPhone récent, dernière version d'iOS.",
+      "received_at": "2026-10-15T10:22:00+02:00"
+    },
+    {
+      "ref": "M037",
+      "channel": "slack",
+      "sender_name": "Maxime Renaud",
+      "sender_email": "maxime.renaud@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Support : nouvelle vague de plaintes sur les performances post-release. Les clients mentionnent les temps de chargement, les changements de colonnes et les déplacements de cartes. Ce n'est pas juste un cas isolé.",
+      "received_at": "2026-10-15T14:50:00+02:00"
+    },
+    {
+      "ref": "M038",
+      "channel": "email",
+      "sender_name": "Clara Aubert",
+      "sender_email": "clara.aubert@exemple.fr",
+      "customer_name": "Agence Traverse",
+      "subject": "Possibilité de synchroniser avec Outlook ?",
+      "body": "Bonjour,\n\nNotre équipe utilise Outlook pour organiser ses semaines. Nous aimerions que les échéances des tâches apparaissent automatiquement dans nos agendas. Une synchronisation bidirectionnelle serait intéressante, mais une simple synchronisation Taskflow vers Outlook serait déjà un bon début.\n\nMerci.",
+      "received_at": "2026-10-16T08:55:00+02:00"
+    },
+    {
+      "ref": "M039",
+      "channel": "ticket",
+      "sender_name": "Baptiste Colin",
+      "sender_email": "baptiste.colin@exemple.fr",
+      "customer_name": "Studio Kéron",
+      "subject": "Chargement infini sur un tableau",
+      "body": "Bonjour, depuis la release du 12 octobre, un de nos tableaux reste parfois bloqué sur le chargement. Nous avons environ 200 tâches dessus. En actualisant plusieurs fois, il finit par s'ouvrir, mais c'est très aléatoire.",
+      "received_at": "2026-10-16T11:18:00+02:00"
+    },
+    {
+      "ref": "M040",
+      "channel": "email",
+      "sender_name": "Sophie Caron",
+      "sender_email": "sophie.caron@exemple.fr",
+      "customer_name": "Réseau Terranova",
+      "subject": "Toujours en attente de notre fonctionnalité d'audit",
+      "body": "Bonjour,\n\nNous avons besoin de savoir si vous pourrez développer l'export d'audit avec signature numérique et preuve cryptographique. Cette demande est spécifique à notre organisation et à nos processus de conformité. Elle est suivie par notre direction des risques.\n\nSans visibilité sur cette évolution, il nous sera difficile de justifier le maintien de Taskflow dans notre prochain renouvellement.\n\nBien cordialement.",
+      "received_at": "2026-10-16T15:30:00+02:00"
+    },
+    {
+      "ref": "M041",
+      "channel": "email",
+      "sender_name": "Manon Lefèvre",
+      "sender_email": "manon.lefevre@exemple.fr",
+      "customer_name": "Logistique Boréal",
+      "subject": "Les lenteurs persistent sur nos projets",
+      "body": "Bonjour,\n\nJe reviens vers vous car les lenteurs constatées depuis le 12 octobre sont toujours présentes. Le chargement de nos gros tableaux prend entre 10 et 20 secondes. Nos équipes perdent beaucoup de temps sur des opérations pourtant simples.\n\nAvez-vous identifié l'origine du problème ?",
+      "received_at": "2026-10-19T08:42:00+02:00"
+    },
+    {
+      "ref": "M042",
+      "channel": "ticket",
+      "sender_name": "Paul Mercier",
+      "sender_email": "paul.mercier@exemple.fr",
+      "customer_name": "Cabinet Horizon",
+      "subject": "Nouveau bug après correction",
+      "body": "Bonjour, les tableaux sont un peu plus rapides qu'en début de semaine mais maintenant certaines tâches disparaissent temporairement après un déplacement. Elles réapparaissent après actualisation. Cela arrive surtout sur les tableaux avec beaucoup de colonnes.",
+      "received_at": "2026-10-19T10:16:00+02:00"
+    },
+    {
+      "ref": "M043",
+      "channel": "nps",
+      "sender_name": "Lucas Bonnet",
+      "sender_email": "lucas.bonnet@exemple.fr",
+      "customer_name": "Bâtiment Arpège",
+      "subject": null,
+      "body": "Le produit est globalement très bien mais les temps de chargement depuis la dernière version sont devenus vraiment pénibles. On a besoin que ce soit fluide, nos chefs de chantier l'utilisent toute la journée.",
+      "received_at": "2026-10-19T14:20:00+02:00"
+    },
+    {
+      "ref": "M044",
+      "channel": "email",
+      "sender_name": "Élodie Vincent",
+      "sender_email": "elodie.vincent@exemple.fr",
+      "customer_name": "Groupe Althéa",
+      "subject": "Réduire les notifications automatiques",
+      "body": "Bonjour,\n\nPetite précision concernant notre demande initiale : nous avons surtout besoin de pouvoir désactiver les alertes liées aux changements de statut et aux commentaires. Les notifications d'assignation et de mention doivent rester actives.\n\nMerci !",
+      "received_at": "2026-10-20T09:10:00+02:00"
+    },
+    {
+      "ref": "M045",
+      "channel": "ticket",
+      "sender_name": "Thomas Garnier",
+      "sender_email": "thomas.garnier@exemple.fr",
+      "customer_name": "Pixel & Co",
+      "subject": "Impossible de charger mon tableau",
+      "body": "Depuis la mise à jour du 12/10, mon tableau reste parfois blanc pendant plusieurs secondes avant de s'afficher. J'ai 85 tâches et 6 colonnes. Le problème arrive surtout le matin. Sur mon autre projet, plus petit, tout fonctionne normalement.",
+      "received_at": "2026-10-20T11:05:00+02:00"
+    },
+    {
+      "ref": "M046",
+      "channel": "email",
+      "sender_name": "Chloé Giraud",
+      "sender_email": "chloe.giraud@exemple.fr",
+      "customer_name": "Réseau Kanso",
+      "subject": "Export Excel des tâches filtrées",
+      "body": "Bonjour,\n\nNous aimerions pouvoir exporter nos tâches au format Excel en conservant les filtres appliqués. Aujourd'hui nous exportons tout puis nous devons refaire le tri dans Excel. Ce serait un vrai gain de temps pour nos responsables.\n\nMerci.",
+      "received_at": "2026-10-21T08:50:00+02:00"
+    },
+    {
+      "ref": "M047",
+      "channel": "slack",
+      "sender_name": "Claire Martin",
+      "sender_email": "claire.martin@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Retour démo Groupe Althéa : ils ont apprécié les derniers échanges mais attendent toujours la possibilité de choisir leurs notifications. Le besoin reste important, mais moins urgent qu'en septembre selon leur responsable.",
+      "received_at": "2026-10-21T10:30:00+02:00"
+    },
+    {
+      "ref": "M048",
+      "channel": "email",
+      "sender_name": "Inès Lambert",
+      "sender_email": "ines.lambert@exemple.fr",
+      "customer_name": "Conseil Orbe",
+      "subject": "Partager une vue avec mes collaborateurs",
+      "body": "Bonjour,\n\nNous avons plusieurs vues enregistrées dans notre organisation. Le problème est que chaque collaborateur doit reconstruire les mêmes filtres. Il serait intéressant de pouvoir partager une vue sauvegardée avec toute une équipe ou avec certains collègues.\n\nBonne journée.",
+      "received_at": "2026-10-22T09:25:00+02:00"
+    },
+    {
+      "ref": "M049",
+      "channel": "ticket",
+      "sender_name": "Emma François",
+      "sender_email": "emma.francois@exemple.fr",
+      "customer_name": "Formation Déclic",
+      "subject": "Les rapports sont difficiles à exploiter",
+      "body": "Bonjour, nous avons besoin de rapports différents selon les formations. Il faudrait pouvoir choisir les indicateurs à afficher, par exemple le nombre de tâches terminées, le retard moyen et la charge par formateur. Aujourd'hui les rapports proposés sont trop génériques.",
+      "received_at": "2026-10-22T14:15:00+02:00"
+    },
+    {
+      "ref": "M050",
+      "channel": "email",
+      "sender_name": "Marine Chevalier",
+      "sender_email": "marine.chevalier@exemple.fr",
+      "customer_name": "Groupe Nébula",
+      "subject": "Nouvelle anomalie sur les tableaux",
+      "body": "Bonjour,\n\nNous rencontrons encore des problèmes de performance. Certains tableaux mettent plus de 12 secondes à charger et les filtres ne répondent pas immédiatement. La situation est meilleure qu'au lancement de la release, mais reste loin de ce que nous avions auparavant.\n\nCordialement.",
+      "received_at": "2026-10-23T08:35:00+02:00"
+    },
+    {
+      "ref": "M051",
+      "channel": "app_store",
+      "sender_name": "Utilisateur Taskflow",
+      "sender_email": "mobile-feedback@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "L'appli est pas mal mais on ne peut toujours pas modifier facilement les dates des tâches. Obligé d'ouvrir le navigateur, dommage.",
+      "received_at": "2026-10-23T12:18:00+02:00"
+    },
+    {
+      "ref": "M052",
+      "channel": "ticket",
+      "sender_name": "Baptiste Colin",
+      "sender_email": "baptiste.colin@exemple.fr",
+      "customer_name": "Studio Kéron",
+      "subject": "Erreur 500 à l'ouverture d'un projet",
+      "body": "Bonjour, j'obtiens une erreur 500 quand j'ouvre un projet contenant environ 300 tâches. Les projets avec moins de 50 tâches fonctionnent. J'ai reproduit le problème trois fois aujourd'hui.",
+      "received_at": "2026-10-26T09:05:00+01:00"
+    },
+    {
+      "ref": "M053",
+      "channel": "email",
+      "sender_name": "Sophie Caron",
+      "sender_email": "sophie.caron@exemple.fr",
+      "customer_name": "Réseau Terranova",
+      "subject": "Nouvelle précision sur notre besoin d'audit",
+      "body": "Bonjour,\n\nNous avons également besoin que l'export signé puisse être déclenché automatiquement chaque mois et transmis à notre service conformité. Il faudrait conserver les preuves cryptographiques associées à chaque événement.\n\nCette automatisation fait partie du même besoin de traçabilité que nos précédentes demandes.\n\nCordialement.",
+      "received_at": "2026-10-26T10:40:00+01:00"
+    },
+    {
+      "ref": "M054",
+      "channel": "nps",
+      "sender_name": "Sarah Chevalier",
+      "sender_email": "sarah.chevalier@exemple.fr",
+      "customer_name": "Agence Pollen",
+      "subject": null,
+      "body": "On reçoit encore trop de mails, mais je reconnais que ça s'est amélioré. J'aimerais juste choisir les notifications vraiment utiles pour moi.",
+      "received_at": "2026-10-26T13:10:00+01:00"
+    },
+    {
+      "ref": "M055",
+      "channel": "email",
+      "sender_name": "Hugo Fontaine",
+      "sender_email": "hugo.fontaine@exemple.fr",
+      "customer_name": "Éditions Sillage",
+      "subject": "Ajouter des pièces jointes aux commentaires",
+      "body": "Bonjour,\n\nNous échangeons beaucoup dans les commentaires des tâches. Il serait très utile de pouvoir joindre directement un fichier ou une image à un commentaire, plutôt que de devoir déposer un lien vers un espace de stockage externe.\n\nEst-ce envisageable ?",
+      "received_at": "2026-10-27T09:15:00+01:00"
+    },
+    {
+      "ref": "M056",
+      "channel": "ticket",
+      "sender_name": "Alexandre Girard",
+      "sender_email": "alexandre.girard@exemple.fr",
+      "customer_name": "Industries Calypso",
+      "subject": "Les tableaux mettent toujours trop de temps à charger",
+      "body": "Bonjour, malgré les améliorations récentes, nos tableaux de production sont encore très lents. Nous avons des projets avec 500 à 700 tâches et il faut parfois attendre 18 secondes pour pouvoir travailler. Cela concerne plusieurs utilisateurs.",
+      "received_at": "2026-10-27T11:20:00+01:00"
+    },
+    {
+      "ref": "M057",
+      "channel": "email",
+      "sender_name": "Julie Morel",
+      "sender_email": "julie.morel@exemple.fr",
+      "customer_name": "Bureau Lumen",
+      "subject": "Peut-on modifier les colonnes ?",
+      "body": "Bonjour,\n\nNous aimerions adapter les colonnes du Kanban à notre fonctionnement. En particulier, pouvoir créer une colonne \"En validation client\" entre \"En cours\" et \"Terminé\". Aujourd'hui nous utilisons des étiquettes pour contourner cette limite.\n\nMerci.",
+      "received_at": "2026-10-28T08:45:00+01:00"
+    },
+    {
+      "ref": "M058",
+      "channel": "slack",
+      "sender_name": "Maxime Renaud",
+      "sender_email": "maxime.renaud@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Le support confirme une baisse des tickets liés aux notifications depuis septembre. Le sujet reste présent mais on reçoit beaucoup moins de réclamations depuis les derniers échanges avec les clients.",
+      "received_at": "2026-10-28T10:05:00+01:00"
+    },
+    {
+      "ref": "M059",
+      "channel": "email",
+      "sender_name": "Laura Millet",
+      "sender_email": "laura.millet@exemple.fr",
+      "customer_name": "Mutuelle Solstice",
+      "subject": "Gestion des accès par équipe",
+      "body": "Bonjour,\n\nNous aimerions pouvoir définir des permissions différentes selon les équipes. Par exemple, les managers pourraient modifier les tâches tandis que les collaborateurs externes auraient uniquement accès à la consultation. Aujourd'hui les rôles proposés ne couvrent pas tous nos cas d'usage.\n\nMerci.",
+      "received_at": "2026-10-29T09:35:00+01:00"
+    },
+    {
+      "ref": "M060",
+      "channel": "ticket",
+      "sender_name": "Nicolas Faure",
+      "sender_email": "nicolas.faure@exemple.fr",
+      "customer_name": "Studio Cobalt",
+      "subject": "Application mobile : déconnexion régulière",
+      "body": "Bonjour, l'application mobile me déconnecte plusieurs fois par jour. Je dois ressaisir mon mot de passe à chaque fois. J'utilise l'application Android sur un téléphone récent et je n'ai pas ce problème sur le navigateur.",
+      "received_at": "2026-10-29T14:12:00+01:00"
+    },
+    {
+      "ref": "M061",
+      "channel": "email",
+      "sender_name": "Clara Aubert",
+      "sender_email": "clara.aubert@exemple.fr",
+      "customer_name": "Agence Traverse",
+      "subject": "Améliorer les rapports de projet",
+      "body": "Bonjour,\n\nNous aimerions créer des rapports personnalisés par projet avec des indicateurs choisis librement. Il nous manque notamment la possibilité de comparer le nombre de tâches terminées d'un mois à l'autre et de récupérer ces chiffres dans un fichier Excel.\n\nMerci d'avance.",
+      "received_at": "2026-10-30T08:50:00+01:00"
+    },
+    {
+      "ref": "M062",
+      "channel": "nps",
+      "sender_name": "Élodie Vincent",
+      "sender_email": "elodie.vincent@exemple.fr",
+      "customer_name": "Groupe Althéa",
+      "subject": null,
+      "body": "Les notifications sont mieux depuis quelque temps. Je souhaiterais quand même avoir la main sur les types de messages reçus, car certains ne sont pas utiles à mon travail.",
+      "received_at": "2026-10-30T11:10:00+01:00"
+    },
+    {
+      "ref": "M063",
+      "channel": "email",
+      "sender_name": "Romain Pelletier",
+      "sender_email": "romain.pelletier@exemple.fr",
+      "customer_name": "Finances Opaline",
+      "subject": "Relance finale : export d'audit certifié",
+      "body": "Bonjour,\n\nNous avons besoin d'une réponse ferme sur l'export d'audit signé. Nous devons pouvoir produire un document PDF avec signature numérique et preuve cryptographique pour chaque événement. À défaut d'une solution adaptée, nous devrons réévaluer notre contrat au prochain renouvellement.\n\nMerci de nous faire un retour rapidement.",
+      "received_at": "2026-11-02T09:20:00+01:00"
+    },
+    {
+      "ref": "M064",
+      "channel": "ticket",
+      "sender_name": "Paul Mercier",
+      "sender_email": "paul.mercier@exemple.fr",
+      "customer_name": "Cabinet Horizon",
+      "subject": "Le chargement des vues est toujours lent",
+      "body": "Bonjour, le chargement des vues enregistrées prend encore plusieurs secondes. C'est surtout visible quand on passe d'une vue à l'autre. Les filtres eux-mêmes fonctionnent correctement, c'est l'affichage qui est lent.",
+      "received_at": "2026-11-02T10:45:00+01:00"
+    },
+    {
+      "ref": "M065",
+      "channel": "email",
+      "sender_name": "Manon Lefèvre",
+      "sender_email": "manon.lefevre@exemple.fr",
+      "customer_name": "Logistique Boréal",
+      "subject": "Export des données pour notre reporting",
+      "body": "Bonjour,\n\nNous aimerions pouvoir sélectionner les colonnes à exporter et choisir entre CSV et Excel. Aujourd'hui nous devons supprimer manuellement beaucoup d'informations après l'export. Une sélection des données avant génération serait idéale.\n\nBonne journée.",
+      "received_at": "2026-11-03T08:55:00+01:00"
+    },
+    {
+      "ref": "M066",
+      "channel": "slack",
+      "sender_name": "Claire Martin",
+      "sender_email": "claire.martin@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Point support : les retours sur les performances restent nombreux mais commencent à diminuer. La correction déployée la semaine dernière a visiblement amélioré les temps de chargement, sans tout résoudre sur les gros tableaux.",
+      "received_at": "2026-11-03T11:30:00+01:00"
+    },
+    {
+      "ref": "M067",
+      "channel": "email",
+      "sender_name": "Inès Lambert",
+      "sender_email": "ines.lambert@exemple.fr",
+      "customer_name": "Conseil Orbe",
+      "subject": "Ajouter une date de fin aux commentaires",
+      "body": "Bonjour,\n\nDans nos projets, certains commentaires concernent des informations temporaires. Nous aimerions pouvoir définir une date d'expiration pour un commentaire afin qu'il soit automatiquement masqué après une période donnée.\n\nCe serait utile pour éviter que les informations obsolètes restent visibles trop longtemps.",
+      "received_at": "2026-11-04T09:05:00+01:00"
+    },
+    {
+      "ref": "M068",
+      "channel": "email",
+      "sender_name": "Sophie Caron",
+      "sender_email": "sophie.caron@exemple.fr",
+      "customer_name": "Réseau Terranova",
+      "subject": "Confirmation de notre besoin de signature numérique",
+      "body": "Bonjour,\n\nNotre direction confirme que l'export signé reste une exigence pour le renouvellement. Nous souhaitons également pouvoir sélectionner une période et un périmètre organisationnel avant de générer le rapport d'audit. Les signatures et preuves d'intégrité doivent être conservées.\n\nBien cordialement.",
+      "received_at": "2026-11-04T11:45:00+01:00"
+    },
+    {
+      "ref": "M069",
+      "channel": "ticket",
+      "sender_name": "Lucas Bonnet",
+      "sender_email": "lucas.bonnet@exemple.fr",
+      "customer_name": "Bâtiment Arpège",
+      "subject": "Bug : les filtres ne sont plus appliqués correctement",
+      "body": "Bonjour, lorsque je sélectionne un filtre sur le responsable d'une tâche, certaines tâches appartenant à d'autres responsables restent visibles. Le problème est apparu après la dernière correction. J'ai testé avec plusieurs responsables et le résultat est incohérent.",
+      "received_at": "2026-11-05T08:40:00+01:00"
+    },
+    {
+      "ref": "M070",
+      "channel": "email",
+      "sender_name": "Élodie Vincent",
+      "sender_email": "elodie.vincent@exemple.fr",
+      "customer_name": "Groupe Althéa",
+      "subject": "Dernier retour sur les notifications",
+      "body": "Bonjour,\n\nNous avons encore quelques demandes sur les notifications mais le sujet est nettement moins remonté par les équipes. La possibilité de choisir les événements reçus reste intéressante, sans être aujourd'hui notre priorité numéro un.\n\nMerci.",
+      "received_at": "2026-11-05T10:15:00+01:00"
+    },
+    {
+      "ref": "M071",
+      "channel": "nps",
+      "sender_name": "Manon Lefèvre",
+      "sender_email": "manon.lefevre@exemple.fr",
+      "customer_name": "Logistique Boréal",
+      "subject": null,
+      "body": "Les tableaux sont encore un peu lents, surtout les gros projets. On a quand même retrouvé une expérience acceptable depuis les dernières corrections.",
+      "received_at": "2026-11-05T14:20:00+01:00"
+    },
+    {
+      "ref": "M072",
+      "channel": "email",
+      "sender_name": "Emma François",
+      "sender_email": "emma.francois@exemple.fr",
+      "customer_name": "Formation Déclic",
+      "subject": "Suggestion pour les rapports",
+      "body": "Bonjour,\n\nSerait-il possible de créer un rapport hebdomadaire automatique envoyé chaque lundi aux responsables de formation ? Il contiendrait le nombre de tâches terminées, les retards et les tâches à venir.\n\nCela éviterait de devoir générer manuellement le même rapport chaque semaine.\n\nMerci.",
+      "received_at": "2026-11-06T09:00:00+01:00"
+    },
+    {
+      "ref": "M073",
+      "channel": "email",
+      "sender_name": "Julie Morel",
+      "sender_email": "julie.morel@exemple.fr",
+      "customer_name": "Bureau Lumen",
+      "subject": "Pouvoir dupliquer un tableau",
+      "body": "Bonjour,\n\nNous utilisons régulièrement les mêmes structures de tableaux pour différents clients. Nous aimerions pouvoir dupliquer un tableau complet avec ses colonnes et ses paramètres, sans devoir tout reconstruire à chaque fois.\n\nMerci.",
+      "received_at": "2026-11-06T11:25:00+01:00"
+    },
+    {
+      "ref": "M074",
+      "channel": "ticket",
+      "sender_name": "Antoine Blanc",
+      "sender_email": "antoine.blanc@exemple.fr",
+      "customer_name": "Maison Épure",
+      "subject": "Impossible de recevoir l'email de validation",
+      "body": "Bonjour, je souhaite inviter un nouveau collaborateur mais il ne reçoit pas l'email de validation. Nous avons vérifié les spams et essayé avec une autre adresse. Pouvez-vous vérifier ?",
+      "received_at": "2026-11-06T15:10:00+01:00"
+    },
+    {
+      "ref": "M075",
+      "channel": "slack",
+      "sender_name": "Maxime Renaud",
+      "sender_email": "maxime.renaud@exemple.fr",
+      "customer_name": null,
+      "subject": null,
+      "body": "Les remontées notifications sont en baisse depuis septembre. À surveiller mais pas de signal d'urgence cette semaine. Côté perf, encore quelques tickets sur les gros espaces, mais beaucoup moins qu'à la mi-octobre.",
+      "received_at": "2026-11-07T09:35:00+01:00"
+    },
+    {
+      "ref": "M076",
+      "channel": "email",
+      "sender_name": "Laura Millet",
+      "sender_email": "laura.millet@exemple.fr",
+      "customer_name": "Mutuelle Solstice",
+      "subject": "Plus de contrôle sur les accès externes",
+      "body": "Bonjour,\n\nNous aimerions pouvoir inviter des utilisateurs externes avec des droits limités à certains projets uniquement. Aujourd'hui, nous devons créer des comptes avec des permissions trop larges ou renoncer à leur donner accès.\n\nIl faudrait pouvoir définir précisément les projets visibles pour chaque profil externe.",
+      "received_at": "2026-11-07T11:05:00+01:00"
+    },
+    {
+      "ref": "M077",
+      "channel": "email",
+      "sender_name": "Service communication",
+      "sender_email": "newsletter@exemple.fr",
+      "customer_name": null,
+      "subject": "La newsletter Taskflow de novembre",
+      "body": "Découvrez nos nouveautés du mois : astuces pour organiser vos projets, conseils de productivité et témoignage client. Retrouvez notre guide gratuit sur le travail collaboratif.",
+      "received_at": "2026-11-07T14:00:00+01:00"
+    },
+    {
+      "ref": "M078",
+      "channel": "email",
+      "sender_name": "Chloé Giraud",
+      "sender_email": "chloe.giraud@exemple.fr",
+      "customer_name": "Réseau Kanso",
+      "subject": "Plusieurs demandes de notre équipe",
+      "body": "Bonjour,\n\nNous avons trois besoins qui reviennent :\n- Pouvoir enregistrer les filtres utilisés chaque semaine.\n- Exporter uniquement les colonnes utiles au format Excel.\n- Recevoir une notification lorsqu'une tâche dont nous sommes responsables arrive à échéance.\n\nMerci de prendre ces sujets en compte.",
+      "received_at": "2026-11-08T08:35:00+01:00"
+    },
+    {
+      "ref": "M079",
+      "channel": "email",
+      "sender_name": "Service commercial partenaire",
+      "sender_email": "offres@exemple.fr",
+      "customer_name": null,
+      "subject": "Proposition de partenariat",
+      "body": "Bonjour, nous accompagnons les éditeurs SaaS dans leur stratégie d'acquisition et souhaitons vous proposer un échange de 30 minutes pour vous présenter nos services. Seriez-vous disponible cette semaine ?",
+      "received_at": "2026-11-08T09:45:00+01:00"
+    },
+    {
+      "ref": "M080",
+      "channel": "ticket",
+      "sender_name": "Maxime André",
+      "sender_email": "maxime.andre@exemple.fr",
+      "customer_name": "Les Créatifs Associés",
+      "subject": "Ça ne fonctionne pas",
+      "body": "Bonjour, depuis quelques jours ça ne fonctionne plus correctement. C'est assez pénible pour notre équipe. Pouvez-vous regarder ?",
+      "received_at": "2026-11-08T11:20:00+01:00"
+    }
+  ],
+  "expected": [
+    {
+      "message_ref": "M001",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de sélectionner individuellement les événements qui déclenchent des notifications.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M002",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre d'enregistrer et de retrouver des configurations de filtres sur les tableaux.",
+          "expected_feature": "F11",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M003",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre à chaque utilisateur de personnaliser les notifications qu'il reçoit selon les événements.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M004",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de personnaliser les colonnes des tableaux Kanban, notamment leur nom et leur ordre.",
+          "expected_feature": "F01",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M005",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Réduire les notifications non pertinentes en permettant de choisir les événements suivis.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M006",
+      "category": "support",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M007",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Fournir un historique détaillé et exportable des modifications effectuées sur les tâches et projets.",
+          "expected_feature": "F12",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M008",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Simplifier les actions de modification des tâches depuis l'application mobile.",
+          "expected_feature": "F07",
+          "theme": "Application mobile"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M009",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de définir des permissions plus granulaires, notamment des droits de lecture seule sur les projets.",
+          "expected_feature": "F08",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M010",
+      "category": "bug",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M011",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de sauvegarder des vues avec leurs filtres pour les retrouver ultérieurement.",
+          "expected_feature": "F11",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M012",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de sélectionner les types de notifications reçues.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        },
+        {
+          "request": "Permettre d'enregistrer des configurations de filtres réutilisables sur les tableaux.",
+          "expected_feature": "F11",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M013",
+      "category": "support",
+      "feedbacks": [],
+      "missing_info": true
+    },
+    {
+      "message_ref": "M014",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de sauvegarder et partager des vues filtrées avec les autres membres d'une équipe.",
+          "expected_feature": "F11",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M015",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de modifier rapidement les échéances et les responsables des tâches depuis l'application mobile.",
+          "expected_feature": "F07",
+          "theme": "Application mobile"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M016",
+      "category": "support",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M017",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de personnaliser les notifications pour éviter les alertes concernant des événements non pertinents.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M018",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Synchroniser les échéances des tâches Taskflow avec les calendriers externes Google Calendar et Outlook.",
+          "expected_feature": "F06",
+          "theme": "Intégrations"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M019",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Fournir un export du journal d'audit avec signature numérique vérifiable, horodatage certifié et empreinte cryptographique par événement.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M020",
+      "category": "bug",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M021",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Fournir un export du journal d'audit avec signature numérique vérifiable et preuve cryptographique de l'intégrité des événements.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M022",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre d'enregistrer plusieurs vues filtrées et de leur attribuer un nom.",
+          "expected_feature": "F11",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M023",
+      "category": "support",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M024",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Inclure tous les types de modifications, notamment les changements de permissions et les suppressions, dans l'export d'audit signé et certifié.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M025",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M026",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M027",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M028",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M029",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M030",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M031",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M032",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": true
+    },
+    {
+      "message_ref": "M033",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M034",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M035",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Fournir un export du journal d'audit au format PDF avec signature numérique et empreinte cryptographique par événement.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M036",
+      "category": "bug",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M037",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M038",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Synchroniser automatiquement les échéances des tâches Taskflow avec Outlook.",
+          "expected_feature": "F06",
+          "theme": "Intégrations"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M039",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M040",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Fournir un export d'audit signé numériquement avec preuve cryptographique d'intégrité pour répondre aux exigences de conformité spécifiques du client.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M041",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M042",
+      "category": "bug",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M043",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M044",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de choisir les types de notifications reçues en conservant les alertes d'assignation et de mention.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M045",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M046",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre d'exporter au format Excel uniquement les tâches correspondant aux filtres appliqués.",
+          "expected_feature": "F02",
+          "theme": "Reporting et exports"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M047",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de personnaliser les événements déclenchant des notifications.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M048",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de partager des vues sauvegardées avec des collaborateurs ou des équipes.",
+          "expected_feature": "F11",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M049",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de créer des rapports personnalisés avec une sélection d'indicateurs métier.",
+          "expected_feature": "F02",
+          "theme": "Reporting et exports"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M050",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M051",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Faciliter la modification des dates des tâches depuis l'application mobile.",
+          "expected_feature": "F07",
+          "theme": "Application mobile"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M052",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M053",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre la génération et l'envoi mensuels automatisés d'exports d'audit signés et certifiés.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M054",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de sélectionner les notifications utiles à chaque utilisateur.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M055",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de joindre des fichiers et des images directement aux commentaires des tâches.",
+          "expected_feature": "new:Pièces jointes dans les commentaires",
+          "theme": "Collaboration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M056",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M057",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre d'ajouter et de personnaliser les colonnes des tableaux Kanban.",
+          "expected_feature": "F01",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M058",
+      "category": "autre",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M059",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de définir des permissions différentes selon les équipes et les profils utilisateurs.",
+          "expected_feature": "F08",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M060",
+      "category": "bug",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M061",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de créer des rapports personnalisés avec des indicateurs comparatifs et leur export Excel.",
+          "expected_feature": "F02",
+          "theme": "Reporting et exports"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M062",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de personnaliser les notifications selon les besoins de chaque utilisateur.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M063",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Fournir un export d'audit PDF avec signature numérique et preuve cryptographique pour les besoins de conformité.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M064",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M065",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de sélectionner les colonnes à inclure dans un export CSV ou Excel.",
+          "expected_feature": "F02",
+          "theme": "Reporting et exports"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M066",
+      "category": "autre",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M067",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de définir une date d'expiration pour masquer automatiquement les commentaires devenus obsolètes.",
+          "expected_feature": "new:Expiration des commentaires",
+          "theme": "Collaboration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M068",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de filtrer les exports d'audit par période et périmètre organisationnel tout en conservant les signatures et preuves d'intégrité.",
+          "expected_feature": "new:Export d'audit signé et certifié",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M069",
+      "category": "bug",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M070",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre aux utilisateurs de sélectionner les événements déclenchant des notifications.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M071",
+      "category": "bug",
+      "feedbacks": [
+        {
+          "request": "Corriger les lenteurs de chargement et d'interaction sur les tableaux depuis la release du 12 octobre.",
+          "expected_feature": "F04",
+          "theme": "Performance et fiabilité"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M072",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de générer et d'envoyer automatiquement chaque semaine des rapports de projet personnalisés.",
+          "expected_feature": "F02",
+          "theme": "Reporting et exports"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M073",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de dupliquer un tableau en conservant ses colonnes et sa configuration.",
+          "expected_feature": "new:Duplication de tableaux",
+          "theme": "Vues et tableaux"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M074",
+      "category": "support",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M075",
+      "category": "autre",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M076",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de limiter les accès des utilisateurs externes à une sélection précise de projets.",
+          "expected_feature": "F08",
+          "theme": "Droits et administration"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M077",
+      "category": "spam",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M078",
+      "category": "feedback",
+      "feedbacks": [
+        {
+          "request": "Permettre de sauvegarder et retrouver des configurations de filtres réutilisables.",
+          "expected_feature": "F11",
+          "theme": "Vues et tableaux"
+        },
+        {
+          "request": "Permettre de sélectionner les colonnes et le format des exports de données.",
+          "expected_feature": "F02",
+          "theme": "Reporting et exports"
+        },
+        {
+          "request": "Envoyer une notification lorsqu'une tâche assignée approche de sa date d'échéance.",
+          "expected_feature": "F03",
+          "theme": "Notifications"
+        }
+      ],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M079",
+      "category": "commercial",
+      "feedbacks": [],
+      "missing_info": false
+    },
+    {
+      "message_ref": "M080",
+      "category": "support",
+      "feedbacks": [],
+      "missing_info": true
+    }
+  ],
+  "demo_messages": [
+    {
+      "ref": "D1",
+      "channel": "email",
+      "sender_name": "Manon Lefèvre",
+      "sender_email": "manon.lefevre@exemple.fr",
+      "customer_name": "Logistique Boréal",
+      "subject": "Nos tableaux sont toujours trop lents",
+      "body": "Bonjour,\n\nJe vous contacte car nos équipes rencontrent toujours des difficultés depuis votre mise à jour du 12 octobre. Nous avons plusieurs projets avec beaucoup de tâches et certains tableaux mettent plus de 15 secondes à s'afficher. Les déplacements de cartes sont également très lents. Avant cette livraison, nous n'avions aucun problème de ce type.\n\nC'est devenu un vrai frein à notre utilisation quotidienne. Pouvez-vous nous confirmer que le sujet est pris en charge et nous donner de la visibilité sur une correction ?\n\nMerci d'avance."
+    },
+    {
+      "ref": "D2",
+      "channel": "email",
+      "sender_name": "Alexandre Girard",
+      "sender_email": "alexandre.girard@exemple.fr",
+      "customer_name": "Industries Calypso",
+      "subject": "Renouvellement de notre contrat et gestion des permissions",
+      "body": "Bonjour,\n\nNous utilisons Taskflow dans plusieurs départements et nous avons besoin de permissions beaucoup plus granulaires pour nos équipes et nos prestataires externes.\n\nAujourd'hui, nous ne pouvons pas suffisamment limiter les accès aux projets sensibles. Ce point est bloquant pour notre organisation et nous avons déjà commencé à étudier des solutions concurrentes.\n\nSi vous ne pouvez pas nous proposer une solution ou une feuille de route crédible avant notre prochain renouvellement, nous devrons sérieusement envisager de quitter Taskflow.\n\nNous attendons un retour rapide de votre part.\n\nCordialement."
+    },
+    {
+      "ref": "D3",
+      "channel": "email",
+      "sender_name": "Camille Roux",
+      "sender_email": "camille.roux@exemple.fr",
+      "customer_name": "Collectif Mistral",
+      "subject": "Une amélioration serait vraiment utile",
+      "body": "Bonjour,\n\nJe voulais vous faire part d'un petit souci avec Taskflow. Ce n'est pas très pratique dans certaines situations et plusieurs personnes de l'équipe m'en ont parlé. Est-ce que vous pourriez améliorer cela ?\n\nMerci."
+    }
+  ]
+}
