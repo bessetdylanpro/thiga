@@ -56,7 +56,6 @@ export default async function PlaybookPage() {
           <input name="points_per_sprint" type="number" defaultValue={capacity.points_per_sprint} style={{ width: 70 }} /> points / sprint
           <button>Enregistrer</button>
         </form>
-        <div className="row"><b style={{ minWidth: 200 }}>Poids du scoring</b><span className="muted">Formule RICE standard pour l’instant (réglage à venir).</span></div>
       </div>
 
       <h2>Consignes et règles apprises</h2>

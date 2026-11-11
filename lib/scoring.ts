@@ -44,6 +44,17 @@ export function computeScore(input: ScoreInput): Score {
   return { feedbacks, reach, impact, confidence, effort, rice };
 }
 
+// Suggestion MoSCoW à partir du classement RICE parmi les features ouvertes.
+// Le premier quart est proposé en Must, jusqu'à 60 % en Should, le reste en Could.
+// Ce n'est qu'une suggestion : le PO choisit.
+export function suggestMoscow(rank: number, total: number): 'must' | 'should' | 'could' {
+  if (total <= 0) return 'should';
+  const p = rank / total; // rank commence à 1
+  if (p <= 0.25) return 'must';
+  if (p <= 0.6) return 'should';
+  return 'could';
+}
+
 // Une feature déjà priorisée passe "à revoir" si son score monte d'au moins 20 %.
 export const REVIEW_THRESHOLD = 0.2;
 export function needsReview(oldRice: number | null, newRice: number): boolean {

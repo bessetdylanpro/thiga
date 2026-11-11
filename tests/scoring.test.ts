@@ -44,3 +44,12 @@ test('à revoir : seulement si le score monte d’au moins 20 %', () => {
   assert.equal(needsReview(10, 12), true);
   assert.equal(needsReview(null, 50), false);
 });
+
+test('MoSCoW suggéré selon le rang', async () => {
+  const { suggestMoscow } = await import('../lib/scoring.ts');
+  assert.equal(suggestMoscow(1, 16), 'must');
+  assert.equal(suggestMoscow(4, 16), 'must');
+  assert.equal(suggestMoscow(5, 16), 'should');
+  assert.equal(suggestMoscow(9, 16), 'should');
+  assert.equal(suggestMoscow(10, 16), 'could');
+});

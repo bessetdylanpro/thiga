@@ -12,6 +12,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <strong>Hub PO</strong>
           <nav>
             <Link href="/">Pipeline</Link>
+            <Link href="/assistant">Assistant</Link>
             <Link href="/playbook">Playbook</Link>
             <Link href="/tendances">Tendances</Link>
             <Link href="/integrations">Intégrations</Link>

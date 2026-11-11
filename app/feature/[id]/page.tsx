@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import AutoRefresh from '@/components/AutoRefresh';
 import SubmitButton from '@/components/SubmitButton';
 import { getFeatureDetail } from '@/lib/data';
+import { suggestMoscow } from '@/lib/scoring';
 import { n8nConfigured } from '@/lib/n8n';
 import {
   acceptFeature, refuseFeature, markReviewed, requestEvaluation, requestStory, validateStory, rejectStory,
@@ -33,6 +34,10 @@ export default async function FeaturePage({ params }: { params: Promise<{ id: st
   const { feature: f, evidence, story, arr, decisions } = d;
   const s = f.score;
   const clients = new Set(evidence.map((e) => e.customer?.id).filter(Boolean)).size;
+  // Rang de cette feature parmi les features ouvertes, pour la suggestion MoSCoW
+  const open = [f, ...d.others].filter((x) => x.stage !== 'refuse').sort((a, b) => b.score.rice - a.score.rice);
+  const rank = open.findIndex((x) => x.id === f.id) + 1;
+  const suggested = suggestMoscow(rank, open.length);
 
   return (
     <>
@@ -80,9 +85,12 @@ export default async function FeaturePage({ params }: { params: Promise<{ id: st
             <h3>Décision</h3>
             {f.stage === 'a_prioriser' && (
               <>
+                <p className="muted">
+                  Suggestion : <b>{suggested.charAt(0).toUpperCase() + suggested.slice(1)}</b> ({rank}<sup>e</sup> score RICE sur {open.length} features ouvertes)
+                </p>
                 <form action={acceptFeature} className="row">
                   <input type="hidden" name="feature_id" value={f.id} />
-                  <MoscowSelect />
+                  <MoscowSelect defaultValue={suggested} />
                   <input name="reason" placeholder="Raison (optionnel)" />
                   <button className="primary">Accepter</button>
                 </form>
