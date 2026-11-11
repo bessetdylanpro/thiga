@@ -1,0 +1,392 @@
+{
+  "name": "Rédaction",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "write-story",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "4571325b-85c5-40e6-94bb-5c5047318cc9",
+      "name": "Webhook",
+      "webhookId": "bd52ca27-d357-4c85-b1ee-1e33db79c3c9"
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "tableId": "v_open_features",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "id",
+              "condition": "eq",
+              "keyValue": "={{ $json.body.feature_id }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "53a628f9-b74d-4d59-92d0-da2e65a7df9d",
+      "name": "Feature",
+      "credentials": {
+        "supabaseApi": {
+          "id": "9orkw7i3dWFZLvrS",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "tableId": "v_feature_evidence",
+        "returnAll": true,
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "feature_id",
+              "condition": "eq",
+              "keyValue": "={{ $('Webhook').first().json.body.feature_id }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        448,
+        0
+      ],
+      "id": "2844efe1-7231-44d7-85fd-3be59ae8daed",
+      "name": "Preuves",
+      "alwaysOutputData": true,
+      "credentials": {
+        "supabaseApi": {
+          "id": "9orkw7i3dWFZLvrS",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "getAll",
+        "tableId": "v_reference_stories",
+        "returnAll": true
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        672,
+        0
+      ],
+      "id": "03c2819b-a224-4a13-a56d-91dbd52cf7d0",
+      "name": "Références",
+      "executeOnce": true,
+      "credentials": {
+        "supabaseApi": {
+          "id": "9orkw7i3dWFZLvrS",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "claude-sonnet-5",
+          "cachedResultName": "Claude Sonnet 5"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.6,
+      "position": [
+        784,
+        208
+      ],
+      "id": "d1f9258d-e388-4eb1-b9e4-712de258f554",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "maBlhmrwkZKX0nMQ",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "schemaType": "manual",
+        "inputSchema": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": { \"type\": \"string\" },\n    \"as_a\": { \"type\": \"string\" },\n    \"i_want\": { \"type\": \"string\" },\n    \"so_that\": { \"type\": \"string\" },\n    \"acceptance_criteria\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"given\": { \"type\": \"string\" },\n          \"when\": { \"type\": \"string\" },\n          \"then\": { \"type\": \"string\" }\n        },\n        \"required\": [\"given\", \"when\", \"then\"]\n      }\n    },\n    \"story_points\": { \"type\": \"integer\", \"enum\": [1, 2, 3, 5, 8, 13] },\n    \"complexity_reason\": { \"type\": \"string\" }\n  },\n  \"required\": [\"title\", \"as_a\", \"i_want\", \"so_that\", \"acceptance_criteria\", \"story_points\", \"complexity_reason\"]\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        1024,
+        208
+      ],
+      "id": "a3062f35-12f1-4287-a0de-d6af9f31a8e0",
+      "name": "Structured Output Parser"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Tu rédiges une user story pour le Product Owner de Taskflow, un SaaS B2B de gestion de projet.\n\nRègles :\n- as_a commence par \"En tant que\", i_want par \"je veux\", so_that par \"afin de\".\n- 3 à 5 critères d'acceptation au format Given / When / Then.\n- story_points : 1, 2, 3, 5, 8 ou 13, en comparant avec les stories de référence ci-dessous.\n- complexity_reason : une phrase.\n- Même style que les stories de référence. Français correct, avec accents.\n\n{{ $('Webhook').first().json.body.feedback_from_po ? 'Correction demandée par le PO sur la version précédente : ' + $('Webhook').first().json.body.feedback_from_po : '' }}\n\nStories de référence du PO :\n{{ $('Références').all().map(s => `- [${s.json.story_points} pts] ${s.json.as_a}, ${s.json.i_want}, ${s.json.so_that}`).join('\\n') }}\n\nFeature : {{ $('Feature').first().json.title }}\nProblème : {{ $('Feature').first().json.problem ?? 'non renseigné' }}\n\nCe que disent les clients :\n{{ $('Preuves').all().filter(p => p.json.request).map(p => '- ' + p.json.request).join('\\n') || '- aucune preuve' }}",
+        "hasOutputParser": true,
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        896,
+        0
+      ],
+      "id": "3cf781f2-8330-4678-ab75-e503938ab4e4",
+      "name": "Rédacteur",
+      "executeOnce": true,
+      "retryOnFail": true,
+      "maxTries": 2
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "={{ { ...$json.output, feature_id: $('Webhook').first().json.body.feature_id, is_reference: false, status: 'brouillon' } }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1264,
+        0
+      ],
+      "id": "ff41ce50-d004-4ccf-b030-aad2f47de621",
+      "name": "Préparer story"
+    },
+    {
+      "parameters": {
+        "tableId": "stories",
+        "dataToSend": "autoMapInputData"
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        1488,
+        0
+      ],
+      "id": "bfdddd07-2ff9-4ddd-b59f-68af8718d559",
+      "name": "Créer story",
+      "credentials": {
+        "supabaseApi": {
+          "id": "9orkw7i3dWFZLvrS",
+          "name": "Supabase account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "tableId": "features",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "id",
+              "condition": "eq",
+              "keyValue": "={{ $('Webhook').first().json.body.feature_id }}"
+            }
+          ]
+        },
+        "fieldsUi": {
+          "fieldValues": [
+            {
+              "fieldId": "stage",
+              "fieldValue": "story_a_relire"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.supabase",
+      "typeVersion": 1,
+      "position": [
+        1632,
+        0
+      ],
+      "id": "b062c73d-6f97-421d-a93b-80218f39b9cd",
+      "name": "MAJ feature",
+      "executeOnce": true,
+      "credentials": {
+        "supabaseApi": {
+          "id": "9orkw7i3dWFZLvrS",
+          "name": "Supabase account"
+        }
+      }
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "besset.app.n8n.cloud",
+            "user-agent": "node",
+            "content-length": "53",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "accept-language": "*",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "54.160.169.211",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "US",
+            "cf-ray": "a58c1e455ce62f6b-IAD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "sec-fetch-mode": "cors",
+            "x-forwarded-for": "54.160.169.211, 172.70.38.101",
+            "x-forwarded-host": "besset.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-28-854bc9cc5d-tnzht",
+            "x-invocation-id": "cdg1::p8ndz-1794387748480-f19a91fad1fe",
+            "x-is-trusted": "yes",
+            "x-real-ip": "54.160.169.211",
+            "x-vercel-id": "cdg1::p8ndz-1794387748480-f19a91fad1fe"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "feature_id": "9815c73d-7e4f-4ef0-9a60-45686b8de809"
+          },
+          "webhookUrl": "https://besset.app.n8n.cloud/webhook-test/write-story",
+          "executionMode": "test"
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Feature",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Feature": {
+      "main": [
+        [
+          {
+            "node": "Preuves",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preuves": {
+      "main": [
+        [
+          {
+            "node": "Références",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Références": {
+      "main": [
+        [
+          {
+            "node": "Rédacteur",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Rédacteur",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Rédacteur",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rédacteur": {
+      "main": [
+        [
+          {
+            "node": "Préparer story",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Préparer story": {
+      "main": [
+        [
+          {
+            "node": "Créer story",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Créer story": {
+      "main": [
+        [
+          {
+            "node": "MAJ feature",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "9345c534-1011-4cf6-9fbc-7a6f36bd45ec",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "54807a91d8400e339f40233af91c7365336f7da4bab7f78ab4ba60209d0b7c63"
+  },
+  "nodeGroups": [],
+  "id": "Md5WnUJxYcQ5WCo8",
+  "tags": []
+}
