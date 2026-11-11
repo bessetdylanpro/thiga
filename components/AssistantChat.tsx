@@ -1,6 +1,7 @@
 'use client';
 // Chat de l'assistant du PO, intégré au hub.
 import { useEffect, useRef, useState } from 'react';
+import Markdown from './Markdown';
 
 type Msg = { role: 'user' | 'assistant'; text: string };
 
@@ -41,7 +42,7 @@ export default function AssistantChat({ suggestions }: { suggestions: string[] }
       <div className="panel chat">
         <div className="chat-log">
           {messages.map((m, i) => (
-            <div key={i} className={`bubble ${m.role}`}>{m.text}</div>
+            <div key={i} className={`bubble ${m.role}`}>{m.role === 'assistant' ? <Markdown text={m.text} /> : m.text}</div>
           ))}
           {loading && <div className="bubble assistant muted">L’assistant consulte le backlog…</div>}
           <div ref={end} />
