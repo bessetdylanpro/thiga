@@ -16,8 +16,8 @@ export async function recomputeFeature(featureId: string, newFeedback: boolean) 
   const { data: fbs } = await db().from('feedbacks').select('customer_id').eq('feature_id', featureId).eq('status', 'rattache');
   const s = computeScore({
     customerIds: ((fbs ?? []) as { customer_id: string | null }[]).map((x) => x.customer_id),
-    impact: f.impact,
-    effort: f.effort,
+    impact: f.impact_po ?? f.impact,
+    effort: f.effort_po ?? f.effort,
   });
   const alreadyPrioritized = f.stage !== 'a_prioriser' && f.stage !== 'refuse';
   await db().from('features').update({

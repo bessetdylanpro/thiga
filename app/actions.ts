@@ -13,6 +13,12 @@ const str = (fd: FormData, k: string) => {
   return typeof v === 'string' && v.trim() ? v.trim() : null;
 };
 
+// Depuis la fiche d'un feedback, on revient au pipeline après l'action.
+const done = (fd: FormData) => {
+  revalidatePath('/');
+  if (str(fd, 'back')) redirect('/');
+};
+
 // ---------- Colonne "À trier" ----------
 
 export async function attachFeedback(fd: FormData) {
@@ -20,7 +26,7 @@ export async function attachFeedback(fd: FormData) {
   const featureId = str(fd, 'feature_id');
   if (!feedbackId || !featureId) return;
   await attach(feedbackId, featureId, 'po');
-  revalidatePath('/');
+  done(fd);
 }
 
 export async function createFeatureFromFeedback(fd: FormData) {
@@ -40,21 +46,14 @@ export async function createFeatureFromFeedback(fd: FormData) {
   });
   await recomputeFeature(feature.id, false);
   await callN8n('evaluate', { feature_id: feature.id });
-  revalidatePath('/');
-}
-
-export async function askMoreInfo(fd: FormData) {
-  const feedbackId = str(fd, 'feedback_id')!;
-  await db().from('feedbacks').update({ status: 'infos_demandees' }).eq('id', feedbackId);
-  await logDecision({ object_type: 'feedback', object_id: feedbackId, action: 'demander_infos' });
-  revalidatePath('/');
+  done(fd);
 }
 
 export async function discardFeedback(fd: FormData) {
   const feedbackId = str(fd, 'feedback_id')!;
   await db().from('feedbacks').update({ status: 'ecarte' }).eq('id', feedbackId);
   await logDecision({ object_type: 'feedback', object_id: feedbackId, action: 'ecarter', reason: str(fd, 'reason') });
-  revalidatePath('/');
+  done(fd);
 }
 
 // ---------- Features ----------
@@ -82,6 +81,31 @@ export async function markReviewed(fd: FormData) {
   await db().from('features').update({ needs_review: false, new_feedbacks: 0, ...(moscow ? { moscow } : {}) }).eq('id', id);
   await logDecision({ object_type: 'feature', object_id: id, action: 'revoir', final_value: { moscow }, reason: str(fd, 'reason') });
   revalidatePath('/');
+  revalidatePath(`/feature/${id}`);
+}
+
+// Le PO corrige l'impact et/ou l'effort : sa valeur prime sur celle de l'agent, même après une réévaluation.
+export async function overrideScore(fd: FormData) {
+  const id = str(fd, 'feature_id')!;
+  const num = (k: string) => { const v = str(fd, k); return v === null ? null : Number(v.replace(',', '.')); };
+  const impact_po = num('impact_po');
+  const effort_po = num('effort_po');
+  const { data: f } = await db().from('features').select('impact,effort').eq('id', id).single();
+  await db().from('features').update({ impact_po, effort_po }).eq('id', id);
+  await logDecision({
+    object_type: 'feature', object_id: id, action: 'ajuster_score',
+    agent_suggestion: { impact: f?.impact, effort: f?.effort },
+    final_value: { impact: impact_po, effort: effort_po },
+    reason: str(fd, 'reason'),
+  });
+  await recomputeFeature(id, false);
+  revalidatePath('/');
+  revalidatePath(`/feature/${id}`);
+}
+
+export async function saveNotes(fd: FormData) {
+  const id = str(fd, 'feature_id')!;
+  await db().from('features').update({ po_notes: str(fd, 'po_notes') }).eq('id', id);
   revalidatePath(`/feature/${id}`);
 }
 

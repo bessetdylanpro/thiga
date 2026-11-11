@@ -17,7 +17,6 @@ export default async function PlaybookPage() {
   const settings = Object.fromEntries(((settingsRows ?? []) as { key: string; value: any }[]).map((r) => [r.key, r.value]));
   const rattachement = settings.mode_rattachement ?? { mode: 'validation', auto_threshold: 0.9 };
   const redaction = settings.mode_redaction ?? { mode: 'validation', only_for: ['must', 'should'] };
-  const capacity = settings.team_capacity ?? { points_per_sprint: 20 };
 
   return (
     <>
@@ -48,12 +47,6 @@ export default async function PlaybookPage() {
           {['must', 'should', 'could'].map((m) => (
             <label key={m}><input type="checkbox" name="only_for" value={m} defaultChecked={redaction.only_for?.includes(m)} /> {m}</label>
           ))}
-          <button>Enregistrer</button>
-        </form>
-        <form action={saveSetting} className="row">
-          <input type="hidden" name="key" value="team_capacity" />
-          <b style={{ minWidth: 200 }}>Capacité de l’équipe</b>
-          <input name="points_per_sprint" type="number" defaultValue={capacity.points_per_sprint} style={{ width: 70 }} /> points / sprint
           <button>Enregistrer</button>
         </form>
       </div>
@@ -122,17 +115,32 @@ export default async function PlaybookPage() {
         </form>
       </div>
 
-      <h2>Specs de référence du PO</h2>
+      <div className="toolbar" style={{ marginTop: 32, marginBottom: 10 }}>
+        <h2 style={{ margin: 0 }}>Stories de référence du PO</h2>
+        <span className="spacer" />
+        <button type="button" disabled title="Bientôt : importer des specs existantes (CSV, Markdown, Notion, Jira) pour que les agents s’en inspirent.">
+          Importer des stories <span className="badge soon">Bientôt</span>
+        </button>
+      </div>
       <div className="panel">
-        <p className="muted">Les agents s’en inspirent pour le format des stories et l’estimation relative de la complexité.</p>
-        <table>
-          <thead><tr><th>Story</th><th>Points</th><th>Critères</th></tr></thead>
-          <tbody>
-            {((refs ?? []) as Story[]).map((s) => (
-              <tr key={s.id}><td>{s.title}</td><td>{s.story_points}</td><td>{s.acceptance_criteria.length}</td></tr>
-            ))}
-          </tbody>
-        </table>
+        <p className="muted" style={{ fontSize: 13 }}>
+          Des user stories déjà écrites et estimées par le PO. L’agent rédacteur s’en sert de modèle :
+          il reprend leur format et leur niveau de détail, et estime les points d’une nouvelle story <b>par comparaison</b>
+          (« plus simple que l’export, à 8 points »). Ici, elles sont importées avec le jeu de données ;
+          dans un vrai projet, le PO importerait ses propres specs.
+        </p>
+        {((refs ?? []) as Story[]).map((s) => (
+          <details key={s.id} style={{ borderTop: '1px solid var(--line)', padding: '8px 0' }}>
+            <summary style={{ marginTop: 0, fontSize: 13, color: 'var(--text)' }}>
+              <b style={{ fontWeight: 500 }}>{s.title}</b>
+            </summary>
+            <p style={{ marginTop: 8 }}><b>{s.as_a}</b>, {s.i_want}, {s.so_that}</p>
+            <ul style={{ margin: '0 0 6px', paddingLeft: 18 }}>
+              {s.acceptance_criteria.map((c, i) => <li key={i} className="muted" style={{ fontSize: 13 }}><b>Étant donné</b> {c.given}, <b>quand</b> {c.when}, <b>alors</b> {c.then}</li>)}
+            </ul>
+            <p className="muted">{s.complexity_reason}</p>
+          </details>
+        ))}
       </div>
     </>
   );

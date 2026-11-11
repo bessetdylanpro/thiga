@@ -8,7 +8,20 @@ import { suggestMoscow } from '@/lib/scoring';
 import { n8nConfigured } from '@/lib/n8n';
 import {
   acceptFeature, refuseFeature, markReviewed, requestEvaluation, requestStory, validateStory, rejectStory,
+  overrideScore, saveNotes,
 } from '../../actions';
+
+const IMPACTS = [
+  { v: 3, label: '3 · massif' }, { v: 2, label: '2 · fort' }, { v: 1, label: '1 · moyen' },
+  { v: 0.5, label: '0,5 · faible' }, { v: 0.25, label: '0,25 · minime' },
+];
+
+// D'où vient la valeur affichée : le PO, l'agent, ou la valeur par défaut
+function source(po: number | null, agent: number | null, unit = '') {
+  if (po !== null) return <span className="badge ok">ajusté par le PO{agent !== null ? ` · agent : ${agent}${unit}` : ''}</span>;
+  if (agent !== null) return <span className="muted">évalué par l’agent</span>;
+  return <span className="muted">par défaut, en attente de l’agent</span>;
+}
 
 export const dynamic = 'force-dynamic';
 
@@ -66,12 +79,35 @@ export default async function FeaturePage({ params }: { params: Promise<{ id: st
             <table>
               <tbody>
                 <tr><td>Reach</td><td>{s.reach}</td><td className="muted">clients distincts (calculé)</td></tr>
-                <tr><td>Impact</td><td>{s.impact}</td><td className="muted">{f.impact === null ? 'par défaut, en attente de l’agent' : 'évalué par l’agent'}</td></tr>
+                <tr><td>Impact</td><td>{s.impact}</td><td>{source(f.impact_po, f.impact)}</td></tr>
                 <tr><td>Confiance</td><td>{Math.round(s.confidence * 100)} %</td><td className="muted">selon le nombre de preuves (calculé)</td></tr>
-                <tr><td>Effort</td><td>{s.effort}</td><td className="muted">{f.effort === null ? 'par défaut, en attente de l’agent' : 'semaines, évalué par l’agent'}</td></tr>
+                <tr><td>Effort</td><td>{s.effort} sem.</td><td>{source(f.effort_po, f.effort, ' sem.')}</td></tr>
                 <tr><td><b>RICE</b></td><td><b>{s.rice}</b></td><td className="muted">Reach × Impact × Confiance ÷ Effort</td></tr>
               </tbody>
             </table>
+            <details style={{ marginTop: 8 }}>
+              <summary>Ajuster l’impact ou l’effort</summary>
+              <p className="muted" style={{ marginTop: 6 }}>Ta valeur remplace celle de l’agent, même après une réévaluation. Laisse vide pour revenir à l’agent.</p>
+              <form action={overrideScore} className="row">
+                <input type="hidden" name="feature_id" value={f.id} />
+                <select name="impact_po" defaultValue={f.impact_po ?? ''}>
+                  <option value="">Impact : agent</option>
+                  {IMPACTS.map((i) => <option key={i.v} value={i.v}>Impact {i.label}</option>)}
+                </select>
+                <input name="effort_po" type="number" step="0.5" min="0.5" placeholder="Effort (sem.)" defaultValue={f.effort_po ?? ''} style={{ width: 120 }} />
+                <input name="reason" placeholder="Pourquoi ? (optionnel)" style={{ minWidth: 200 }} />
+                <button>Enregistrer</button>
+              </form>
+            </details>
+          </div>
+
+          <div className="panel">
+            <h3>Notes du PO</h3>
+            <form action={saveNotes}>
+              <input type="hidden" name="feature_id" value={f.id} />
+              <textarea name="po_notes" defaultValue={f.po_notes ?? ''} rows={4} placeholder="Tes notes : contexte, échanges avec l’équipe, engagements clients…" style={{ width: '100%', resize: 'vertical', fontSize: 13 }} />
+              <div className="row"><SubmitButton pendingLabel="Enregistrement…">Enregistrer les notes</SubmitButton></div>
+            </form>
           </div>
 
           <div className="panel">

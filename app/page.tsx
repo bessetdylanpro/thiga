@@ -1,11 +1,11 @@
 // Écran 1 — Pipeline (Kanban du PO)
 import Link from 'next/link';
 import AutoRefresh from '@/components/AutoRefresh';
-import { getPipeline, getThemes, FeatureCard } from '@/lib/data';
+import { getPipeline, FeatureCard } from '@/lib/data';
 import { n8nConfigured } from '@/lib/n8n';
 import { DEMO_MESSAGES } from '@/lib/demo';
 import {
-  analyzeInbox, simulateDemo, attachFeedback, createFeatureFromFeedback, askMoreInfo, discardFeedback,
+  analyzeInbox, simulateDemo, attachFeedback, discardFeedback,
 } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -39,7 +39,7 @@ function FeatureCardView({ f }: { f: FeatureCard }) {
       <div className="badges">
         {f.moscow && <span className={`badge ${f.moscow}`}>{MOSCOW[f.moscow]}</span>}
         {f.theme && <span className="badge">{f.theme}</span>}
-        {f.impact === null && f.stage === 'a_prioriser' && <span className="badge">non évaluée</span>}
+        {f.impact === null && f.impact_po === null && f.stage === 'a_prioriser' && <span className="badge">non évaluée</span>}
         {f.new_feedbacks > 0 && <span className="badge warn">+{f.new_feedbacks} nouveau{f.new_feedbacks > 1 ? 'x' : ''}</span>}
         {f.needs_review && <span className="badge bad">à revoir</span>}
       </div>
@@ -48,10 +48,9 @@ function FeatureCardView({ f }: { f: FeatureCard }) {
 }
 
 export default async function PipelinePage() {
-  const [p, themes] = await Promise.all([getPipeline(), getThemes()]);
+  const p = await getPipeline();
   const name = (id: string | null) => p.customers.find((c) => c.id === id)?.name ?? 'Client inconnu';
   const featureTitle = (id: string | null) => p.features.find((f) => f.id === id)?.title ?? null;
-  const openFeatures = p.features.filter((f) => f.stage !== 'refuse');
   const analyzing = p.incoming.filter((m) => m.status === 'en_analyse').length;
   const received = p.incoming.length - analyzing;
 
@@ -102,8 +101,8 @@ export default async function PipelinePage() {
           {p.toSort.map((fb) => {
             const suggested = featureTitle(fb.suggested_feature_id);
             return (
-              <div key={fb.id} className="card">
-                <div className="card-title">{fb.request ?? fb.message?.subject}</div>
+              <div key={fb.id} className="card clickable">
+                <Link href={`/feedback/${fb.id}`} className="card-title card-link">{fb.request ?? fb.message?.subject}</Link>
                 <div className="muted">{fb.message?.channel} · {name(fb.customer_id)}</div>
                 {fb.missing_info && <div className="badges"><span className="badge warn">infos manquantes</span></div>}
                 {fb.suggested_action && (
@@ -112,51 +111,24 @@ export default async function PipelinePage() {
                     {fb.suggestion_confidence !== null && ` · ${Math.round(fb.suggestion_confidence * 100)} %`}
                   </div>
                 )}
-                <div className="row">
-                  {fb.suggested_action === 'rattacher' && fb.suggested_feature_id && (
+                <div className="row actions">
+                  {fb.suggested_feature_id ? (
                     <form action={attachFeedback}>
                       <input type="hidden" name="feedback_id" value={fb.id} />
                       <input type="hidden" name="feature_id" value={fb.suggested_feature_id} />
                       <button className="primary">Rattacher</button>
                     </form>
+                  ) : (
+                    <Link href={`/feedback/${fb.id}`} className="btn">Rattacher…</Link>
                   )}
-                  <form action={askMoreInfo}>
-                    <input type="hidden" name="feedback_id" value={fb.id} />
-                    <button>Plus d’infos</button>
-                  </form>
                   <form action={discardFeedback}>
                     <input type="hidden" name="feedback_id" value={fb.id} />
                     <button>Écarter</button>
                   </form>
-                  {fb.missing_info && (
-                    <button type="button" disabled title="L’agent enverra au client un email avec 2 ou 3 questions précises, puis mettra la carte à jour avec sa réponse.">
-                      Relancer le client <span className="badge soon">Bientôt</span>
-                    </button>
-                  )}
+                  <button type="button" disabled title="Bientôt : l’agent enverra au client 2 ou 3 questions précises par email, puis mettra la carte à jour avec sa réponse.">
+                    Demander des infos <span className="badge soon">Bientôt</span>
+                  </button>
                 </div>
-                <details>
-                  <summary>Voir le message · autres actions</summary>
-                  {fb.suggestion_reason && <div className="muted">Raison de l’agent : {fb.suggestion_reason}</div>}
-                  {fb.missing_info && <div className="muted">Manque : {fb.missing_info}</div>}
-                  <blockquote>{fb.message?.body}</blockquote>
-                  <form action={attachFeedback} className="row">
-                    <input type="hidden" name="feedback_id" value={fb.id} />
-                    <select name="feature_id" defaultValue="">
-                      <option value="" disabled>Rattacher à…</option>
-                      {openFeatures.map((f) => <option key={f.id} value={f.id}>{f.title}</option>)}
-                    </select>
-                    <button>OK</button>
-                  </form>
-                  <form action={createFeatureFromFeedback} className="row">
-                    <input type="hidden" name="feedback_id" value={fb.id} />
-                    <input name="title" placeholder="Titre de la nouvelle feature" defaultValue={fb.suggested_action === 'creer' ? fb.request ?? '' : ''} />
-                    <select name="theme_id" defaultValue="">
-                      <option value="">Thème…</option>
-                      {themes.filter((t) => t.status === 'actif').map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
-                    </select>
-                    <button>Créer</button>
-                  </form>
-                </details>
               </div>
             );
           })}
@@ -175,7 +147,6 @@ export default async function PipelinePage() {
 
       <div className="footer-zones">
         <div className="zone">Hors sujet (tri) · <b>{p.offTopic}</b></div>
-        <div className="zone">Infos demandées · <b>{p.waitingInfo}</b></div>
         <div className="zone">Écartés · <b>{p.discarded}</b></div>
         <div className="zone">Refusés / Won’t · <b>{p.features.filter((f) => f.stage === 'refuse').length}</b></div>
       </div>

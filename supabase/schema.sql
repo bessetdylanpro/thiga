@@ -58,6 +58,9 @@ create table features (
   effort        numeric,                              -- évalué par l'agent (ex. en semaines)
   rice_score    numeric,                              -- calculé par le hub
   justification text,                                 -- explication de l'agent
+  impact_po     numeric,                              -- impact corrigé par le PO (prime sur l'agent)
+  effort_po     numeric,                              -- effort corrigé par le PO (prime sur l'agent)
+  po_notes      text,                                 -- bloc-notes du PO
   -- suivi des nouveaux feedbacks
   new_feedbacks integer default 0,                    -- badge "+N nouveaux"
   needs_review  boolean default false,                -- badge "à revoir"

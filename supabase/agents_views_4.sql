@@ -34,9 +34,9 @@ base as (
     coalesce(a.n, 0) as feedbacks,
     coalesce(a.reach, 0) as reach,
     coalesce(arr.arr, 0) as arr_concerne,
-    coalesce(f.impact, 1) as impact,
-    case when f.effort > 0 then f.effort else 1 end as effort,
-    (f.impact is not null) as evaluee,
+    coalesce(f.impact_po, f.impact, 1) as impact,
+    case when coalesce(f.effort_po, f.effort) > 0 then coalesce(f.effort_po, f.effort) else 1 end as effort,
+    (f.impact is not null or f.impact_po is not null) as evaluee,
     case when coalesce(a.n, 0) = 0 then 0 else least(1, round(0.4 + 0.1 * a.n, 2)) end as confiance,
     coalesce(a.recent_3w, 0) as feedbacks_3_dernieres_semaines,
     coalesce(a.previous_3w, 0) as feedbacks_3_semaines_precedentes

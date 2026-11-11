@@ -19,6 +19,7 @@ export type Feedback = {
 export type Feature = {
   id: string; title: string; problem: string | null; theme_id: string | null; stage: string;
   moscow: string | null; impact: number | null; effort: number | null; justification: string | null;
+  impact_po: number | null; effort_po: number | null; po_notes: string | null;
   rice_score: number | null; new_feedbacks: number; needs_review: boolean; updated_at: string;
 };
 export type Story = {
@@ -60,8 +61,8 @@ export async function getFeatureCards(): Promise<FeatureCard[]> {
       theme: f.theme_id ? themeName.get(f.theme_id) ?? null : null,
       score: computeScore({
         customerIds: attached.filter((a) => a.feature_id === f.id).map((a) => a.customer_id),
-        impact: f.impact,
-        effort: f.effort,
+        impact: f.impact_po ?? f.impact,
+        effort: f.effort_po ?? f.effort,
       }),
     }))
     .sort((a, b) => b.score.rice - a.score.rice);
@@ -78,7 +79,7 @@ export async function getPipeline() {
     Promise.all([
       db().from('messages').select('id', { count: 'exact', head: true }).eq('status', 'hors_sujet'),
       db().from('feedbacks').select('id', { count: 'exact', head: true }).eq('status', 'ecarte'),
-      db().from('feedbacks').select('id', { count: 'exact', head: true }).eq('status', 'infos_demandees'),
+      db().from('feedbacks').select('id,request').eq('status', 'infos_demandees').order('created_at', { ascending: false }),
     ]),
   ]);
   const messageIds = toSort.map((f) => f.message_id);
@@ -92,7 +93,7 @@ export async function getPipeline() {
     customers,
     offTopic: counts[0].count ?? 0,
     discarded: counts[1].count ?? 0,
-    waitingInfo: counts[2].count ?? 0,
+    waiting: ((counts[2].data ?? []) as { id: string; request: string | null }[]),
   };
 }
 
@@ -121,4 +122,25 @@ export async function getFeatureDetail(id: string) {
   const clientIds = new Set(evidence.map((e) => e.customer?.id).filter(Boolean));
   const arr = customers.filter((c) => clientIds.has(c.id)).reduce((s, c) => s + c.arr_eur, 0);
   return { feature, evidence, story: stories[0] ?? null, arr, decisions, others: cards.filter((c) => c.id !== id) };
+}
+
+// Fiche d'un feedback (colonne « À trier ») : le message complet, l'extraction et la suggestion de l'agent.
+export async function getFeedbackDetail(id: string) {
+  const { data: fb } = await db().from('feedbacks').select('*').eq('id', id).maybeSingle();
+  if (!fb) return null;
+  const feedback = fb as Feedback;
+  const [{ data: msg }, features, customers, themes] = await Promise.all([
+    db().from('messages').select('*').eq('id', feedback.message_id).maybeSingle(),
+    getFeatureCards(),
+    getCustomers(),
+    getThemes(),
+  ]);
+  return {
+    feedback,
+    message: (msg ?? null) as Message | null,
+    customer: customers.find((c) => c.id === feedback.customer_id) ?? null,
+    suggested: features.find((f) => f.id === feedback.suggested_feature_id) ?? null,
+    features: features.filter((f) => f.stage !== 'refuse'),
+    themes: themes.filter((t) => t.status === 'actif'),
+  };
 }
