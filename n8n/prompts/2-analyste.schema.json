@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "feedbacks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "request": { "type": "string" },
+          "problem": { "type": "string" },
+          "sentiment": { "type": "string", "enum": ["positif", "neutre", "negatif"] },
+          "severity": { "type": "integer", "enum": [1, 2, 3] },
+          "missing_info": { "type": ["string", "null"] },
+          "suggested_action": { "type": "string", "enum": ["rattacher", "creer", "demander_infos", "ecarter"] },
+          "suggested_feature_id": { "type": ["string", "null"] },
+          "suggestion_confidence": { "type": "number" },
+          "suggestion_reason": { "type": "string" }
+        },
+        "required": [
+          "request", "problem", "sentiment", "severity", "missing_info",
+          "suggested_action", "suggested_feature_id", "suggestion_confidence", "suggestion_reason"
+        ]
+      }
+    }
+  },
+  "required": ["feedbacks"]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "title": { "type": "string" },
+    "as_a": { "type": "string" },
+    "i_want": { "type": "string" },
+    "so_that": { "type": "string" },
+    "acceptance_criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "given": { "type": "string" },
+          "when": { "type": "string" },
+          "then": { "type": "string" }
+        },
+        "required": ["given", "when", "then"]
+      }
+    },
+    "story_points": { "type": "integer", "enum": [1, 2, 3, 5, 8, 13] },
+    "complexity_reason": { "type": "string" }
+  },
+  "required": ["title", "as_a", "i_want", "so_that", "acceptance_criteria", "story_points", "complexity_reason"]
+}
