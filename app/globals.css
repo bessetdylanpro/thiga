@@ -57,3 +57,6 @@ blockquote { margin: 6px 0 0; padding-left: 8px; border-left: 3px solid var(--li
 .md ul { margin: 0 0 6px; padding-left: 18px; }
 .md li { margin-bottom: 3px; }
 .md hr { border: none; border-top: 1px solid var(--line); margin: 8px 0; }
+.md-table { margin: 4px 0 8px; background: transparent; width: auto; }
+.md-table th, .md-table td { padding: 4px 10px; border-bottom: 1px solid var(--line); }
+.md code { background: rgba(0,0,0,0.06); padding: 0 4px; border-radius: 4px; font-size: 12px; }
