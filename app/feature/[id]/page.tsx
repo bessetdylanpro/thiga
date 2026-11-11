@@ -42,18 +42,21 @@ export default async function FeaturePage({ params }: { params: Promise<{ id: st
   return (
     <>
       <AutoRefresh seconds={5} />
-      <p><Link href="/">← Pipeline</Link></p>
+      <p><Link href="/" className="back">← Pipeline</Link></p>
       <h1>{f.title}</h1>
-      <p className="muted">
-        {STAGE_LABEL[f.stage]} {f.theme && `· ${f.theme}`} {f.moscow && `· ${f.moscow.toUpperCase()}`}
-      </p>
+      <div className="meta">
+        <span className="badge">{STAGE_LABEL[f.stage]}</span>
+        {f.theme && <span className="badge">{f.theme}</span>}
+        {f.moscow && <span className={`badge ${f.moscow}`}>{f.moscow === 'wont' ? "Won't" : f.moscow.charAt(0).toUpperCase() + f.moscow.slice(1)}</span>}
+      </div>
+      {f.problem && <p className="muted" style={{ fontSize: 14, maxWidth: 820, marginTop: 8 }}>{f.problem}</p>}
       {f.needs_review && <div className="notice">Le score a fortement augmenté depuis la dernière décision : à revoir.</div>}
 
       <div className="stats">
-        <div className="stat"><span className="muted">Feedbacks</span><b>{s.feedbacks}</b></div>
-        <div className="stat"><span className="muted">Clients identifiés</span><b>{clients}</b></div>
-        <div className="stat"><span className="muted">ARR concerné</span><b>{arr.toLocaleString('fr-FR')} €</b></div>
-        <div className="stat"><span className="muted">Score RICE</span><b>{s.rice}</b></div>
+        <div className="stat"><span>Score RICE</span><b>{s.rice}</b></div>
+        <div className="stat"><span>Feedbacks</span><b>{s.feedbacks}</b></div>
+        <div className="stat"><span>Clients identifiés</span><b>{clients}</b></div>
+        <div className="stat"><span>ARR concerné</span><b>{arr.toLocaleString('fr-FR')} €</b></div>
       </div>
 
       <div className="grid2">
