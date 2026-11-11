@@ -1,4 +1,4 @@
-# Hub PO — Taskflow 
+# Hub PO — Taskflow
 
 Assistant du Product Owner : du feedback client brut à la user story prête pour le dev.
 

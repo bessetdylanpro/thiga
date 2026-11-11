@@ -44,3 +44,9 @@ th, td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: lef
 th { color: var(--muted); font-weight: 500; }
 blockquote { margin: 6px 0 0; padding-left: 8px; border-left: 3px solid var(--line); color: #3d3d3a; white-space: pre-wrap; }
 .notice { background: var(--warn-bg); color: var(--warn); padding: 8px 12px; border-radius: 6px; margin-bottom: 12px; }
+.chat { display: flex; flex-direction: column; height: 70vh; }
+.chat-log { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding-bottom: 8px; }
+.bubble { max-width: 85%; padding: 8px 12px; border-radius: 10px; white-space: pre-wrap; line-height: 1.5; font-size: 14px; }
+.bubble.user { align-self: flex-end; background: var(--accent); color: #fff; }
+.bubble.assistant { align-self: flex-start; background: #f0efeb; }
+.suggestion { display: block; width: 100%; text-align: left; margin-bottom: 6px; padding: 6px 8px; }
